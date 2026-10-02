@@ -52,6 +52,7 @@ jobs:
       ECS_SERVICE_ARN: ${{ secrets.ECS_SERVICE_ARN }}
       APP_URL: ${{ secrets.APP_URL }}
       BEDROCK_SECRET_ARN: ${{ secrets.BEDROCK_SECRET_ARN }}
+      SAVES_COOKIE_SECRET_ARN: ${{ secrets.SAVES_COOKIE_SECRET_ARN }}
 
     steps:
       - name: Check out repository
@@ -138,6 +139,7 @@ jobs:
               --arg region "$AWS_REGION" \
               --arg github_sha "$GITHUB_SHA" \
               --arg bedrock_secret_arn "$BEDROCK_SECRET_ARN" \
+              --arg saves_cookie_secret_arn "$SAVES_COOKIE_SECRET_ARN" \
               '{
                 image: $image,
                 containerPort: 8000,
@@ -175,6 +177,10 @@ jobs:
                   {
                     name: "AWS_BEARER_TOKEN_BEDROCK",
                     valueFrom: $bedrock_secret_arn
+                  },
+                  {
+                    name: "SAVES_COOKIE_SECRET",
+                    valueFrom: $saves_cookie_secret_arn
                   }
                 ]
               }'
