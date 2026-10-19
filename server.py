@@ -289,9 +289,7 @@ async def application_request_context(request: Request, call_next):
 
     # Only initialize a ChatSession for routes that need one.
     if request.url.path in SESSION_REQUIRED_PATHS:
-        _, request.state.session = session_store.get_or_create(
-            session_id
-        )
+        _, request.state.session = session_store.get_or_create(session_id)
     else:
         session_store.cleanup()
 

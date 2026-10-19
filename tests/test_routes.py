@@ -1118,7 +1118,6 @@ def test_email_opportunity_returns_404_for_unknown_opportunity(
     assert response.status_code == 404
 
 
-
 def test_unknown_routes_do_not_create_sessions(client):
     """Bot requests must not accumulate in-memory chat sessions."""
 
