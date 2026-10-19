@@ -1117,3 +1117,36 @@ def test_email_opportunity_returns_404_for_unknown_opportunity(
 
     assert response.status_code == 404
 
+
+
+def test_unknown_routes_do_not_create_sessions(client):
+    """Bot requests must not accumulate in-memory chat sessions."""
+
+    assert len(server.session_store._sessions) == 0
+
+    # Simulate 10 bot requests, each without a session cookie.
+    for _ in range(10):
+        client.cookies.clear()
+
+        response = client.get("/.env")
+
+        assert response.status_code == 404
+
+    # No ChatSessions should have been created.
+    assert len(server.session_store._sessions) == 0
+
+    # Check the other problematic URL pattern from our logs.
+    client.cookies.clear()
+
+    response = client.get("/opportunities/example/email")
+
+    assert response.status_code == 405
+    assert len(server.session_store._sessions) == 0
+
+    # A legitimate chat request should still create a session.
+    client.cookies.clear()
+
+    response = client.get("/chat")
+
+    assert response.status_code == 200
+    assert len(server.session_store._sessions) == 1

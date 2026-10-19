@@ -234,6 +234,20 @@ app = FastAPI(lifespan=lifespan)
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 
 
+# Only these routes need an in-memory ChatSession.
+SESSION_REQUIRED_PATHS = {
+    "/chat",
+    "/chat/stream",
+    "/chat/reset",
+    "/chat/profile",
+    "/chat/continue",
+    "/programs",
+    "/opportunities",
+    "/api/rank-programs",
+    "/api/rank-opportunities",
+}
+
+
 def _should_handle_application_request(request: Request) -> bool:
     """Return whether this request should receive app session/log context."""
     path = request.url.path
@@ -264,14 +278,22 @@ async def application_request_context(request: Request, call_next):
 
     request_id = str(uuid.uuid4())
 
-    session_id, session = session_store.get_or_create(
+    # Resolve the browser identity without creating a ChatSession.
+    session_id = session_store.resolve_session_id(
         request.cookies.get(SESSION_COOKIE_NAME)
     )
 
     request.state.request_id = request_id
     request.state.visitor_id = visitor_id_from_session_id(session_id)
     request.state.session_id = session_id
-    request.state.session = session
+
+    # Only initialize a ChatSession for routes that need one.
+    if request.url.path in SESSION_REQUIRED_PATHS:
+        _, request.state.session = session_store.get_or_create(
+            session_id
+        )
+    else:
+        session_store.cleanup()
 
     started_at = time.perf_counter()
     action = _request_action(request)

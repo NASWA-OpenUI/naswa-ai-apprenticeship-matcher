@@ -317,6 +317,13 @@ class SessionStore:
         self._session_id_factory = session_id_factory
         self._sessions: dict[str, ChatSession] = {}
 
+    def resolve_session_id(self, session_id: str | None) -> str:
+        """Return a valid session ID without creating a ChatSession."""
+        if session_id is not None and is_valid_session_id(session_id):
+            return session_id
+
+        return self._session_id_factory()
+
     def get_or_create(
         self,
         session_id: str | None,
@@ -331,8 +338,7 @@ class SessionStore:
         now = self._clock()
         self._cleanup_expired(now)
 
-        if not is_valid_session_id(session_id):
-            session_id = self._session_id_factory()
+        session_id = self.resolve_session_id(session_id)
 
         if session_id not in self._sessions:
             self._sessions[session_id] = ChatSession(
