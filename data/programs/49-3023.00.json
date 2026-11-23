@@ -1,8 +1,9 @@
 {
   "socCode": "49-3023.00",
   "socTitle": "Automotive Service Technicians and Mechanics",
-  "programCount": 2,
+  "programCount": 3,
   "regions": [
+    "Long Island",
     "Mohawk Valley",
     "North Country"
   ],
@@ -1190,8 +1191,8 @@
     {
       "tradeName": "Automotive Service Technician",
       "displayTradeName": "Automotive Service Technician",
-      "description": "An Automotive Service Technician inspects, maintains, and repairs cars and light trucks. They change oil, replace brakes, test batteries, use diagnostic tools to find problems, and fix engines, steering, suspension, and electrical systems. Their work keeps vehicles running reliably, improves fuel use, and helps make roads safer for drivers and passengers.",
-      "programCount": 2,
+      "description": "An Automotive Service Technician inspects, maintains, and repairs cars, trucks, and other vehicles. They change oil, replace brakes, test batteries, use diagnostic tools to find problems, and fix engines, steering, suspension, and electrical systems. Their work keeps vehicles running properly, helps prevent breakdowns, and makes driving safer and more reliable.",
+      "programCount": 3,
       "programs": [
         {
           "programAk": 7580,
@@ -1228,6 +1229,26 @@
           "programGroupType": "Individual - Non Joint",
           "programApproach": "Time",
           "programLength": 48,
+          "ratio": "1:1,1:1",
+          "socCode": "49-3023.00",
+          "socTitle": "Automotive Service Technicians and Mechanics",
+          "opportunities": []
+        },
+        {
+          "programAk": 82454,
+          "sponsorName": "UAW Local 259 Apprenticeship & Educational Fund",
+          "tradeName": "Automotive Service Technician",
+          "addressLine1": "80 Jerusalem Ave",
+          "addressLine2": null,
+          "addressCity": "Hicksville",
+          "addressState": "NY",
+          "addressPostalCode": "11801",
+          "region": "Long Island",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-08-31",
+          "programGroupType": "Group - Joint",
+          "programApproach": "Time",
+          "programLength": 24,
           "ratio": "1:1,1:1",
           "socCode": "49-3023.00",
           "socTitle": "Automotive Service Technicians and Mechanics",

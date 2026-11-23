@@ -1,7 +1,7 @@
 {
   "socCode": "35-2014.00",
   "socTitle": "Cooks, Restaurant",
-  "programCount": 3,
+  "programCount": 2,
   "regions": [
     "Capital Region",
     "Mohawk Valley"
@@ -1066,7 +1066,7 @@
       "tradeName": "Cook (Chef)",
       "displayTradeName": "Cook (Chef)",
       "description": "A Cook, often called a chef, prepares and cooks meals in restaurants, cafeterias, hotels, or other food settings. They chop ingredients, season and cook dishes, plate food, manage kitchen timing, and keep work areas clean and safe. Their work keeps people fed, kitchens running smoothly, and food quality and safety up to standard.",
-      "programCount": 3,
+      "programCount": 2,
       "programs": [
         {
           "programAk": 3786,
@@ -1080,26 +1080,6 @@
           "region": "Capital Region",
           "programStatus": "Active",
           "programApprovalDate": "1989-07-26",
-          "programGroupType": "Individual - Non Joint",
-          "programApproach": "Time",
-          "programLength": 36,
-          "ratio": "1:1,1:1",
-          "socCode": "35-2014.00",
-          "socTitle": "Cooks, Restaurant",
-          "opportunities": []
-        },
-        {
-          "programAk": 7449,
-          "sponsorName": "Mvhs Inc",
-          "tradeName": "Cook (Chef)",
-          "addressLine1": "111 Hospital Drive",
-          "addressLine2": null,
-          "addressCity": "Utica",
-          "addressState": "NY",
-          "addressPostalCode": "13502",
-          "region": "Mohawk Valley",
-          "programStatus": "Probation",
-          "programApprovalDate": "2025-03-20",
           "programGroupType": "Individual - Non Joint",
           "programApproach": "Time",
           "programLength": 36,

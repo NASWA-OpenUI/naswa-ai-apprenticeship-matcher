@@ -1,11 +1,12 @@
 {
   "socCode": "31-9092.00",
   "socTitle": "Medical Assistants",
-  "programCount": 3,
+  "programCount": 4,
   "regions": [
     "Hudson Valley",
     "Mohawk Valley",
-    "New York City"
+    "New York City",
+    "Southern Tier"
   ],
   "onet": {
     "socCode": "31-9092.00",
@@ -1099,8 +1100,28 @@
       "tradeName": "Medical Assistant",
       "displayTradeName": "Medical Assistant",
       "description": "A Medical Assistant works in clinics, doctors’ offices, and other healthcare settings, helping patients and medical staff throughout the day. They take vital signs, prepare exam rooms, update health records, schedule appointments, and may collect lab samples or give basic care instructions. Their work helps keep visits organized, patients informed, and care running smoothly.",
-      "programCount": 3,
+      "programCount": 4,
       "programs": [
+        {
+          "programAk": 10371,
+          "sponsorName": "Cayuga Medical Associates",
+          "tradeName": "Medical Assistant",
+          "addressLine1": "101 Dates Drive",
+          "addressLine2": null,
+          "addressCity": "Ithaca",
+          "addressState": "NY",
+          "addressPostalCode": "14850",
+          "region": "Southern Tier",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-08-24",
+          "programGroupType": "Individual - Non Joint",
+          "programApproach": "Time",
+          "programLength": 12,
+          "ratio": "1:1,1:1",
+          "socCode": "31-9092.00",
+          "socTitle": "Medical Assistants",
+          "opportunities": []
+        },
         {
           "programAk": 10688,
           "sponsorName": "Mvhs Inc",

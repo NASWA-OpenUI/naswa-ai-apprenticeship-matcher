@@ -1,8 +1,10 @@
 {
   "socCode": "15-1232.00",
   "socTitle": "Computer User Support Specialists",
-  "programCount": 2,
+  "programCount": 4,
   "regions": [
+    "Capital Region",
+    "Mohawk Valley",
     "New York City"
   ],
   "onet": {
@@ -1053,8 +1055,8 @@
     {
       "tradeName": "Computer Support Technician",
       "displayTradeName": "Computer Support Technician",
-      "description": "A Computer Support Technician helps people and organizations keep computers and related technology working properly. They install hardware and software, set up devices, troubleshoot errors, remove viruses, reset accounts, and show users how to solve common problems in offices, schools, or shops. Their work keeps systems running, data accessible, and everyday tasks less frustrating.",
-      "programCount": 2,
+      "description": "A Computer Support Technician helps people and organizations fix everyday computer and technology problems. They set up computers, printers, and software, answer help requests, test equipment, troubleshoot slow or broken systems, and show users how to solve simple issues. Their work keeps computers, networks, and office systems running reliably and makes daily tasks easier.",
+      "programCount": 4,
       "programs": [
         {
           "programAk": 13632,
@@ -1077,6 +1079,26 @@
           "opportunities": []
         },
         {
+          "programAk": 14614,
+          "sponsorName": "87 Staffing LLC",
+          "tradeName": "Computer Support Technician",
+          "addressLine1": "117 W Liberty St Suite 6",
+          "addressLine2": null,
+          "addressCity": "Rome",
+          "addressState": "NY",
+          "addressPostalCode": "13440",
+          "region": "Mohawk Valley",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-09-23",
+          "programGroupType": "Individual - Non Joint",
+          "programApproach": null,
+          "programLength": null,
+          "ratio": "1:1,1:1",
+          "socCode": "15-1232.00",
+          "socTitle": "Computer User Support Specialists",
+          "opportunities": []
+        },
+        {
           "programAk": 18497,
           "sponsorName": "Borough Of Manhattan Community College",
           "tradeName": "Computer Support Technician",
@@ -1091,6 +1113,26 @@
           "programGroupType": "Individual - Non Joint",
           "programApproach": "Time",
           "programLength": 12,
+          "ratio": "1:1,1:1",
+          "socCode": "15-1232.00",
+          "socTitle": "Computer User Support Specialists",
+          "opportunities": []
+        },
+        {
+          "programAk": 126915,
+          "sponsorName": "Youthful Impact Foundation, Inc",
+          "tradeName": "Computer Support Technician",
+          "addressLine1": "99 Washington Avenue",
+          "addressLine2": null,
+          "addressCity": "Albany",
+          "addressState": "NY",
+          "addressPostalCode": "12210",
+          "region": "Capital Region",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-09-25",
+          "programGroupType": "Group - Non Joint",
+          "programApproach": null,
+          "programLength": null,
           "ratio": "1:1,1:1",
           "socCode": "15-1232.00",
           "socTitle": "Computer User Support Specialists",

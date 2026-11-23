@@ -1160,7 +1160,7 @@
     {
       "tradeName": "Electro-Mechanical Technician",
       "displayTradeName": "Electro-Mechanical Technician",
-      "description": "An Electro-Mechanical Technician installs, tests, repairs, and maintains machines that use both electrical and mechanical parts. They trace wiring, replace sensors, adjust motors, line up moving parts, and use tools and test equipment to find problems on factory floors or in workshops. Their work keeps equipment running safely, accurately, and with less downtime.",
+      "description": "An Electro-Mechanical Technician installs, tests, repairs, and maintains machines that use both electrical and mechanical parts. They trace wiring, replace sensors and motors, adjust moving parts, read diagrams, and use meters and hand tools to find problems on factory equipment or automated systems. Their work keeps machines running safely, accurately, and with less downtime.",
       "programCount": 10,
       "programs": [
         {

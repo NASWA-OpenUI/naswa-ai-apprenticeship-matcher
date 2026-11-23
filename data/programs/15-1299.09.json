@@ -1,8 +1,9 @@
 {
   "socCode": "15-1299.09",
   "socTitle": "Information Technology Project Managers",
-  "programCount": 6,
+  "programCount": 7,
   "regions": [
+    "Capital Region",
     "Central New York",
     "Finger Lakes",
     "Hudson Valley",
@@ -1072,8 +1073,8 @@
     {
       "tradeName": "Project Manager",
       "displayTradeName": "Project Manager",
-      "description": "A Project Manager plans and leads a project from start to finish. They break the work into steps, set schedules and budgets, assign tasks, track progress, solve problems, and keep workers, clients, and suppliers informed through meetings, calls, and reports. Their work keeps projects organized, on time, on budget, and running smoothly.",
-      "programCount": 6,
+      "description": "A Project Manager plans and leads a project from start to finish. They break the work into steps, set schedules and budgets, assign tasks, track progress, solve problems, and keep workers, clients, and suppliers informed through meetings, calls, and reports. Their work helps projects stay organized, on time, on budget, and running smoothly.",
+      "programCount": 7,
       "programs": [
         {
           "programAk": 4433,
@@ -1139,7 +1140,7 @@
           "programAk": 11841,
           "sponsorName": "Macny, The Manufacturers Association",
           "tradeName": "Project Manager",
-          "addressLine1": "5788 Widewater Parkway",
+          "addressLine1": "5788 Widewaters Parkway",
           "addressLine2": null,
           "addressCity": "Syracuse",
           "addressState": "NY",
@@ -1187,6 +1188,26 @@
           "region": "New York City",
           "programStatus": "Active",
           "programApprovalDate": "2022-02-08",
+          "programGroupType": "Group - Non Joint",
+          "programApproach": "Time",
+          "programLength": 12,
+          "ratio": "1:1,1:1",
+          "socCode": "15-1299.09",
+          "socTitle": "Information Technology Project Managers",
+          "opportunities": []
+        },
+        {
+          "programAk": 126902,
+          "sponsorName": "Youthful Impact Foundation, Inc",
+          "tradeName": "Project Manager",
+          "addressLine1": "99 Washington Avenue",
+          "addressLine2": null,
+          "addressCity": "Albany",
+          "addressState": "NY",
+          "addressPostalCode": "12210",
+          "region": "Capital Region",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-09-25",
           "programGroupType": "Group - Non Joint",
           "programApproach": "Time",
           "programLength": 12,

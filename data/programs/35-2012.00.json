@@ -1,7 +1,7 @@
 {
   "socCode": "35-2012.00",
   "socTitle": "Cooks, Institution and Cafeteria",
-  "programCount": 5,
+  "programCount": 4,
   "regions": [
     "Capital Region",
     "Finger Lakes",
@@ -1030,7 +1030,7 @@
       "tradeName": "Cook",
       "displayTradeName": "Cook",
       "description": "A Cook prepares and cooks food in places like restaurants, cafeterias, hospitals, or hotels. They chop ingredients, follow recipes, grill, bake, fry, season dishes, watch cooking times, and keep work areas clean and safe. Their work helps people get meals that are ready on time, taste good, and are safe to eat.",
-      "programCount": 5,
+      "programCount": 4,
       "programs": [
         {
           "programAk": 4234,
@@ -1047,26 +1047,6 @@
           "programGroupType": "Group - Non Joint",
           "programApproach": "Competency",
           "programLength": null,
-          "ratio": "1:1,1:1",
-          "socCode": "35-2012.00",
-          "socTitle": "Cooks, Institution and Cafeteria",
-          "opportunities": []
-        },
-        {
-          "programAk": 10765,
-          "sponsorName": "Mvhs Inc",
-          "tradeName": "Cook",
-          "addressLine1": "111 Hospital Drive",
-          "addressLine2": null,
-          "addressCity": "Utica",
-          "addressState": "NY",
-          "addressPostalCode": "13502",
-          "region": "Mohawk Valley",
-          "programStatus": "Probation",
-          "programApprovalDate": "2025-03-20",
-          "programGroupType": "Individual - Non Joint",
-          "programApproach": "Time",
-          "programLength": 24,
           "ratio": "1:1,1:1",
           "socCode": "35-2012.00",
           "socTitle": "Cooks, Institution and Cafeteria",

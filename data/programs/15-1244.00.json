@@ -1,8 +1,9 @@
 {
   "socCode": "15-1244.00",
   "socTitle": "Network and Computer Systems Administrators",
-  "programCount": 2,
+  "programCount": 3,
   "regions": [
+    "Capital Region",
     "Mohawk Valley"
   ],
   "onet": {
@@ -1101,8 +1102,8 @@
     {
       "tradeName": "Network Administrator",
       "displayTradeName": "Network Administrator",
-      "description": "A Network Administrator sets up, monitors, and maintains the computer networks that connect offices, devices, and systems. They install routers and switches, manage user accounts, fix internet or server problems, update security settings, and test backups so data can be recovered. Their work keeps computers, phones, files, and online services running safely and reliably.",
-      "programCount": 1,
+      "description": "A Network Administrator manages the computer networks that keep an organization connected. They set up routers, switches, wireless systems, and servers, create user accounts, monitor traffic, fix connection problems, and install security updates. Their work keeps email, internet, shared files, and business systems running reliably and helps protect data and devices.",
+      "programCount": 2,
       "programs": [
         {
           "programAk": 18417,
@@ -1123,13 +1124,33 @@
           "socCode": "15-1244.00",
           "socTitle": "Network and Computer Systems Administrators",
           "opportunities": []
+        },
+        {
+          "programAk": 126925,
+          "sponsorName": "Youthful Impact Foundation, Inc",
+          "tradeName": "Network Administrator",
+          "addressLine1": "99 Washington Avenue",
+          "addressLine2": null,
+          "addressCity": "Albany",
+          "addressState": "NY",
+          "addressPostalCode": "12210",
+          "region": "Capital Region",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-09-25",
+          "programGroupType": "Group - Non Joint",
+          "programApproach": null,
+          "programLength": null,
+          "ratio": "1:1,1:1",
+          "socCode": "15-1244.00",
+          "socTitle": "Network and Computer Systems Administrators",
+          "opportunities": []
         }
       ]
     },
     {
       "tradeName": "Systems Engineer",
       "displayTradeName": "Systems Engineer",
-      "description": "A Systems Engineer designs and manages the computer-based systems that help an organization work smoothly. They plan how hardware, software, networks, and data tools fit together, test performance, fix problems, and help upgrades run properly. Their work keeps important technology connected, reliable, and secure for everyday business, communication, and services.",
+      "description": "A Systems Engineer plans and manages how complex computer systems work together. They map out networks, software, hardware, and security needs, test how the parts connect, fix problems, and help upgrades run smoothly. Their work keeps business systems reliable, data moving, and the tools people use every day running safely.",
       "programCount": 1,
       "programs": [
         {

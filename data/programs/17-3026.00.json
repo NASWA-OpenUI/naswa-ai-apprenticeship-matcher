@@ -1,7 +1,7 @@
 {
   "socCode": "17-3026.00",
   "socTitle": "Industrial Engineering Technologists and Technicians",
-  "programCount": 7,
+  "programCount": 6,
   "regions": [
     "Capital Region",
     "Central New York",
@@ -1168,8 +1168,8 @@
     {
       "tradeName": "Industrial Manufacturing Technician",
       "displayTradeName": "Industrial Manufacturing Technician",
-      "description": "An Industrial Manufacturing Technician keeps factory machines and production systems working properly. They set up equipment, monitor controls, test parts, adjust machines, fix minor problems, and do routine maintenance on lines that make products. Their work helps factories run smoothly, reduces breakdowns, and keeps everyday goods being made safely and on time.",
-      "programCount": 7,
+      "description": "An Industrial Manufacturing Technician works in factories to keep production equipment and processes running smoothly. They set up machines, monitor controls, test products, adjust parts, troubleshoot problems, and do basic maintenance while following safety and quality rules. Their work helps build reliable products, reduce waste, and keep manufacturing lines running safely and efficiently.",
+      "programCount": 6,
       "programs": [
         {
           "programAk": 133,
@@ -1224,26 +1224,6 @@
           "programStatus": "Active",
           "programApprovalDate": "2018-06-14",
           "programGroupType": "Group - Non Joint",
-          "programApproach": "Time",
-          "programLength": 16,
-          "ratio": "1:1,1:1",
-          "socCode": "17-3026.00",
-          "socTitle": "Industrial Engineering Technologists and Technicians",
-          "opportunities": []
-        },
-        {
-          "programAk": 11769,
-          "sponsorName": "Ultrafab, Inc.",
-          "tradeName": "Industrial Manufacturing Technician",
-          "addressLine1": "1050 Hook Road",
-          "addressLine2": null,
-          "addressCity": "Farmington",
-          "addressState": "NY",
-          "addressPostalCode": "14425",
-          "region": "Finger Lakes",
-          "programStatus": "Active",
-          "programApprovalDate": "2023-06-22",
-          "programGroupType": "Individual - Non Joint",
           "programApproach": "Time",
           "programLength": 16,
           "ratio": "1:1,1:1",

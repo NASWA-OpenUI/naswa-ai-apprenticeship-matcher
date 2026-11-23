@@ -1,9 +1,10 @@
 {
   "socCode": "51-5112.00",
   "socTitle": "Printing Press Operators",
-  "programCount": 1,
+  "programCount": 2,
   "regions": [
-    "Capital Region"
+    "Capital Region",
+    "Long Island"
   ],
   "onet": {
     "socCode": "51-5112.00",
@@ -1061,9 +1062,37 @@
   },
   "trades": [
     {
+      "tradeName": "Narrow Web Flexographic Press Operator",
+      "displayTradeName": "Narrow Web Flexographic Press Operator",
+      "description": "A Narrow Web Flexographic Press Operator runs printing presses that print labels, tags, and packaging on narrow rolls of paper, plastic, or foil. They set up plates, inks, and rollers, watch color and print quality, adjust the machine as it runs, and clean and maintain it. Their work helps products stay labeled, packaged, and easy to track.",
+      "programCount": 1,
+      "programs": [
+        {
+          "programAk": 104675,
+          "sponsorName": "Overnight Labels, LLC",
+          "tradeName": "Narrow Web Flexographic Press Operator",
+          "addressLine1": "151-15 West Industry Court",
+          "addressLine2": null,
+          "addressCity": "Deer Park",
+          "addressState": "NY",
+          "addressPostalCode": "11729",
+          "region": "Long Island",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-09-10",
+          "programGroupType": "Individual - Non Joint",
+          "programApproach": "Time",
+          "programLength": 24,
+          "ratio": "1:1,1:1",
+          "socCode": "51-5112.00",
+          "socTitle": "Printing Press Operators",
+          "opportunities": []
+        }
+      ]
+    },
+    {
       "tradeName": "Offset Lithographic Press Operator",
       "displayTradeName": "Offset Lithographic Press Operator",
-      "description": "An Offset Lithographic Press Operator runs large printing presses that transfer ink from metal plates onto paper. They set up the press, load paper and ink, line up colors, watch for smudges or misprints, and adjust the machine as pages roll through at high speed. Their work keeps books, labels, packaging, and other printed materials clear, accurate, and consistent.",
+      "description": "An Offset Lithographic Press Operator runs large printing presses that transfer ink from metal plates onto paper, cardboard, or other materials. They set up the press, load paper and ink, adjust color and alignment, watch for smudges or jams, and clean the equipment. Their work keeps printed books, packaging, labels, and forms accurate and consistent.",
       "programCount": 1,
       "programs": [
         {

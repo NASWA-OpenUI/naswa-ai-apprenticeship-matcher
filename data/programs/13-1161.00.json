@@ -1,12 +1,11 @@
 {
   "socCode": "13-1161.00",
   "socTitle": "Market Research Analysts and Marketing Specialists",
-  "programCount": 5,
+  "programCount": 4,
   "regions": [
     "Central New York",
     "Mohawk Valley",
-    "New York City",
-    "Southern Tier"
+    "New York City"
   ],
   "onet": {
     "socCode": "13-1161.00",
@@ -986,7 +985,7 @@
       "tradeName": "Marketing Coordinator",
       "displayTradeName": "Marketing Coordinator",
       "description": "A Marketing Coordinator helps plan and carry out a company’s marketing work. They write and schedule social media posts, update websites, help create ads and email campaigns, organize events, track results, and keep projects moving between designers, sales staff, and managers. Their work helps businesses reach customers, share clear information, and keep sales efforts organized.",
-      "programCount": 5,
+      "programCount": 4,
       "programs": [
         {
           "programAk": 9503,
@@ -1000,26 +999,6 @@
           "region": "Mohawk Valley",
           "programStatus": "Probation",
           "programApprovalDate": "2025-06-03",
-          "programGroupType": "Individual - Non Joint",
-          "programApproach": "Time",
-          "programLength": 18,
-          "ratio": "1:1,1:1",
-          "socCode": "13-1161.00",
-          "socTitle": "Market Research Analysts and Marketing Specialists",
-          "opportunities": []
-        },
-        {
-          "programAk": 9776,
-          "sponsorName": "Finger Lakes Community Newspaper, LLC",
-          "tradeName": "Marketing Coordinator",
-          "addressLine1": "109 N Cayuga St",
-          "addressLine2": null,
-          "addressCity": "Ithaca",
-          "addressState": "NY",
-          "addressPostalCode": "14850",
-          "region": "Southern Tier",
-          "programStatus": "Probation",
-          "programApprovalDate": "2026-02-26",
           "programGroupType": "Individual - Non Joint",
           "programApproach": "Time",
           "programLength": 18,
@@ -1072,7 +1051,7 @@
           "programAk": 18201,
           "sponsorName": "Macny, The Manufacturers Association",
           "tradeName": "Marketing Coordinator",
-          "addressLine1": "5788 Widewater Parkway",
+          "addressLine1": "5788 Widewaters Parkway",
           "addressLine2": null,
           "addressCity": "Syracuse",
           "addressState": "NY",

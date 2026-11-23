@@ -1,9 +1,8 @@
 {
   "socCode": "51-3092.00",
   "socTitle": "Food Batchmakers",
-  "programCount": 2,
+  "programCount": 1,
   "regions": [
-    "Central New York",
     "Western New York"
   ],
   "onet": {
@@ -1085,7 +1084,7 @@
       "tradeName": "Dairy Processor",
       "displayTradeName": "Dairy Processor",
       "description": "A Dairy Processor works in a plant that turns raw milk into products like cheese, butter, yogurt, and cream. They run and watch machines, measure ingredients, pasteurize milk, fill containers, clean equipment, and check quality and food safety. Their work keeps dairy products fresh, safe to eat, and ready for stores and kitchens.",
-      "programCount": 2,
+      "programCount": 1,
       "programs": [
         {
           "programAk": 8361,
@@ -1100,26 +1099,6 @@
           "programStatus": "Probation",
           "programApprovalDate": "2025-02-25",
           "programGroupType": "Group - Non Joint",
-          "programApproach": "Time",
-          "programLength": 36,
-          "ratio": "1:1,1:1",
-          "socCode": "51-3092.00",
-          "socTitle": "Food Batchmakers",
-          "opportunities": []
-        },
-        {
-          "programAk": 13351,
-          "sponsorName": "Cayuga Milk Ingredients",
-          "tradeName": "Dairy Processor",
-          "addressLine1": "15 Eagle Drive",
-          "addressLine2": null,
-          "addressCity": "Auburn",
-          "addressState": "NY",
-          "addressPostalCode": "13201",
-          "region": "Central New York",
-          "programStatus": "Probation",
-          "programApprovalDate": "2024-03-19",
-          "programGroupType": "Individual - Non Joint",
           "programApproach": "Time",
           "programLength": 36,
           "ratio": "1:1,1:1",

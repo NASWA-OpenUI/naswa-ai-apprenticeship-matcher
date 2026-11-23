@@ -1054,65 +1054,7 @@
           "ratio": "1:1,1:4",
           "socCode": "47-2221.00",
           "socTitle": "Structural Iron and Steel Workers",
-          "opportunities": [
-            {
-              "id": "ironworkers-jatc-lu-417-newburgh-ironworker-outside-apprentice",
-              "sourceUrl": "https://dol.ny.gov/news/ironworkers-jatc-lu-417-newburgh",
-              "sourceTitle": "Ironworkers JATC LU #417 (Newburgh)",
-              "jobTitle": "Ironworker (Outside) Apprentice",
-              "socCode": "47-2221.00",
-              "numberOfOpenings": 10,
-              "sponsorName": "Joint Apprenticeship Committee for Ironworkers, Local Union #417",
-              "unionName": "Ironworkers Local Union #417",
-              "locationSummary": "Wallkill, NY; Local Union #417 jurisdiction in Dutchess, Orange, Putman, Rockland, Sullivan, and Ulster counties",
-              "regions": [
-                "Hudson Valley"
-              ],
-              "recruitmentStartDate": "2025-10-14",
-              "recruitmentEndDate": "2026-10-13",
-              "applicationStartDate": "2025-10-14",
-              "applicationEndDate": "2026-05-31",
-              "applicationMethods": [
-                "in_person_application"
-              ],
-              "applicationSummary": "Apply in person at Local Union #417 in Wallkill during the recruitment period. Applications are available Monday through Friday, 9:00 a.m. to 12:00 p.m. and 1:00 p.m. to 3:30 p.m., excluding legal holidays, and must be received by May 31, 2026.",
-              "applicationWebsite": null,
-              "applicationEmail": null,
-              "applicationPhone": null,
-              "applicationInPersonAddress": "Local Union #417, 583 Route 32, Wallkill, NY 12589",
-              "applicationMailingAddress": null,
-              "applicationHours": "Monday through Friday, 9:00 a.m. to 12:00 p.m. and 1:00 p.m. to 3:30 p.m., excluding legal holidays",
-              "applicationLimit": null,
-              "applicationLimitDetails": null,
-              "applicationFee": null,
-              "applicationFeeDetails": null,
-              "ageRequirement": "Must be at least 18 years old.",
-              "educationRequirement": "Must have a high school diploma or a high school equivalency diploma such as TASC or GED.",
-              "residencyRequirement": "Must reside within the Local Union #417 jurisdiction and be a resident of Dutchess, Orange, Putman, Rockland, Sullivan, or Ulster County.",
-              "transportationRequirement": "Must have reliable transportation to job sites and required classes within the Local Union #417 jurisdiction, and must have a valid driver's license. Apprentices may be required to operate company vehicles.",
-              "drugTestRequirement": "Must pass a drug screening at an approved facility, at the union's expense if required, after selection and prior to enrollment.",
-              "classRequirement": "Must be able to attend required classes at the approved school within the Local Union #417 jurisdiction.",
-              "allRequirements": [
-                "Must be at least 18 years old. Proof will be required after selection and prior to enrollment in apprenticeship.",
-                "Must have a high school diploma or a high school equivalency diploma such as TASC or GED. Proof will be required.",
-                "Must be physically able to perform the work of an Ironworker as determined by a physical agility test conducted by Local Union #417, including climbing a 40-foot ladder and not being afraid of heights, climbing a column, walking on a beam, pulling a 40-pound bucket, carrying and moving 80 pounds of reinforcing rods from one location to another, and demonstrating applicable trade-related skills such as welding, burning, and tying reinforcing bars.",
-                "Must pass a drug screening at an approved facility, at the union's expense, if required, after selection and prior to enrollment in apprenticeship.",
-                "Must have reliable means of transportation to and from various job sites and required classes at the approved school within the jurisdiction of Local Union #417, including Dutchess, Orange, Putman, Rockland, Sullivan, and Ulster counties.",
-                "Must reside within the jurisdiction of Local Union #417 and be a resident of one of these counties: Dutchess, Orange, Putman, Rockland, Sullivan, or Ulster.",
-                "Must have a valid driver's license; apprentices may be required to operate company vehicles.",
-                "Must have the ability to purchase tools as needed; tools will cost approximately $500.",
-                "Must be able to read a ruler.",
-                "Must have hand-eye coordination.",
-                "Must be able to calculate basic applications."
-              ],
-              "requirementsSummary": "Applicants must be at least 18, have a high school diploma or equivalent, live in the Local 417 jurisdiction, and have reliable transportation plus a valid driver's license. A physical agility test, drug screening, and proof of tool-purchase ability are also required.",
-              "contactName": "Ironworkers Local Union #417",
-              "contactPhone": "(845) 566-8417",
-              "contactEmail": null,
-              "contactWebsite": null,
-              "contactSummary": "Contact Ironworkers Local Union #417 for further information at (845) 566-8417."
-            }
-          ]
+          "opportunities": []
         },
         {
           "programAk": 1325,
@@ -1258,7 +1200,7 @@
               "id": "iron-workers-local-union-6-ironworker-outside-apprentice",
               "sourceUrl": "https://dol.ny.gov/news/iron-workers-local-union-6",
               "sourceTitle": "Iron Workers Local Union 6",
-              "jobTitle": "Ironworker (outside) Apprentice",
+              "jobTitle": "Ironworker (Outside) Apprentice",
               "socCode": "47-2221.00",
               "numberOfOpenings": 20,
               "sponsorName": "Joint Apprenticeship and Training Committee for Ironworkers, Local Union #6",

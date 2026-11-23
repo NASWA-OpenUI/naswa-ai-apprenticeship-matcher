@@ -10,19 +10,19 @@
     "numberOfOpenings": 48,
     "sponsorName": "JATC for the Roofing Industry of Rochester, Local Union #22",
     "unionName": "Local Union #22",
-    "locationSummary": "Rochester, NY area; jurisdiction includes Livingston, Monroe, Ontario, Wayne, and Yates counties",
+    "locationSummary": "Rochester, NY area; applicants must live within the JATC jurisdiction in Livingston, Monroe, Ontario, Wayne, or Yates counties",
     "regions": [
       "Finger Lakes"
     ],
-    "recruitmentStartDate": "2026-02-06",
-    "recruitmentEndDate": "2027-02-05",
-    "applicationStartDate": "2026-02-06",
-    "applicationEndDate": "2027-02-05",
+    "recruitmentStartDate": "2027-02-08",
+    "recruitmentEndDate": "2028-02-07",
+    "applicationStartDate": "2027-02-08",
+    "applicationEndDate": "2028-02-05",
     "applicationMethods": [
       "in_person_application",
       "appointment_required"
     ],
-    "applicationSummary": "Obtain and submit applications in person at 280 Metro Park, Rochester, NY 14623, Monday through Friday from 9:00 a.m. to 3:00 p.m., or by appointment, during the recruitment period.",
+    "applicationSummary": "Apply in person at the JATC office in Rochester, Monday through Friday from 9:00 a.m. to 3:00 p.m., or by appointment, during the recruitment period. Applications must be received by February 5, 2028.",
     "applicationWebsite": null,
     "applicationEmail": null,
     "applicationPhone": null,
@@ -35,24 +35,28 @@
     "applicationFeeDetails": null,
     "ageRequirement": "Must be at least 18 years old.",
     "educationRequirement": null,
-    "residencyRequirement": "Must reside within the jurisdiction of JATC for the Roofing Industry of Rochester, Local Union #22, including Livingston, Monroe, Ontario, Wayne, and/or Yates counties.",
+    "residencyRequirement": "Must reside within the JATC jurisdiction, including Livingston, Monroe, Ontario, Wayne, and/or Yates counties.",
     "transportationRequirement": "Must have reliable transportation to and from various job sites and required classes at the approved school.",
     "drugTestRequirement": "May be required to pass a drug screening at the sponsor's expense after selection and before enrollment.",
     "classRequirement": "Must be able to attend required classes at the approved school.",
     "allRequirements": [
       "Must be at least 18 years old.",
-      "Must attest in writing that they are physically capable of performing the work of a roofer, including repetitive heavy lifting, kneeling, squatting, and walking; climbing and working off ladders and scaffolds; working from high heights, which may require wearing safety protective equipment; working in extreme temperatures and severe weather conditions including extreme cold and heat; and working while wearing respirators.",
-      "Must sign a statement indicating that they are residents within the jurisdiction of JATC for the Roofing Industry of Rochester, Local Union #22, including the counties of Livingston, Monroe, Ontario, Wayne, and/or Yates.",
+      "Must attest in writing that they are physically capable of performing Roofer work, including repetitive heavy lifting, kneeling, squatting, and walking.",
+      "Must attest in writing that they are physically capable of climbing and working off ladders and scaffolds.",
+      "Must attest in writing that they are physically capable of working from high heights, which may require wearing safety protective equipment.",
+      "Must attest in writing that they are physically capable of working in extreme temperatures and severe weather conditions, including extreme cold and heat.",
+      "Must attest in writing that they are physically capable of working while wearing respirators.",
+      "Must sign a statement indicating residency within the jurisdiction of JATC for the Roofing Industry of Rochester, Local Union #22, including Livingston, Monroe, Ontario, Wayne, and/or Yates counties.",
       "Must have reliable means of transportation to and from various job sites and required classes at the approved school.",
       "Must be legally authorized to work in the USA.",
-      "May be required to pass a drug screening, at the expense of the sponsor, after selection and prior to enrollment in apprenticeship."
+      "May be required to pass a drug screening at the expense of the sponsor after selection and prior to enrollment in apprenticeship."
     ],
-    "requirementsSummary": "Applicants must be at least 18, live within the local jurisdiction, have reliable transportation, and be legally authorized to work in the U.S. They must also attest to being physically able to do the work, and may need to pass a drug screen after selection.",
+    "requirementsSummary": "Applicants must be at least 18, live within the JATC jurisdiction, have reliable transportation, and be legally authorized to work in the U.S. They must also be physically able to do demanding roofing work and may need to pass a drug screen.",
     "contactName": "JATC for the Roofing Industry of Rochester, Local Union #22",
     "contactPhone": "(585) 235-3098",
     "contactEmail": null,
     "contactWebsite": null,
-    "contactSummary": "Contact the JATC for the Roofing Industry of Rochester, Local Union #22 for further information."
+    "contactSummary": "Contact the JATC for the Roofing Industry of Rochester, Local Union #22 at (585) 235-3098 for more information."
   },
   "jobDescription": {
     "displayJobTitle": "Roofer",

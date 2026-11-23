@@ -1,7 +1,7 @@
 {
   "socCode": "47-2141.00",
   "socTitle": "Painters, Construction and Maintenance",
-  "programCount": 14,
+  "programCount": 15,
   "regions": [
     "Capital Region",
     "Central New York",
@@ -1087,7 +1087,7 @@
           "programAk": 2106,
           "sponsorName": "Finishing Trades Institute Of New York",
           "tradeName": "Painter and Decorator (Structural Steel-Bridges)",
-          "addressLine1": "45-15 36Th Street",
+          "addressLine1": "45-15 36Th St",
           "addressLine2": null,
           "addressCity": "Long Island City",
           "addressState": "NY",
@@ -1262,7 +1262,7 @@
       "tradeName": "Painter, Decorator & Paperhanger",
       "displayTradeName": "Painter, Decorator, and Paperhanger",
       "description": "A Painter, Decorator, and Paperhanger finishes and updates indoor and outdoor surfaces in homes, offices, and other buildings. They prepare walls and woodwork, scrape and sand old finishes, fill holes, apply paint or stain, and hang wallpaper neatly and straight. Their work protects surfaces from wear and moisture and makes rooms cleaner, brighter, and easier to maintain.",
-      "programCount": 8,
+      "programCount": 9,
       "programs": [
         {
           "programAk": 2582,
@@ -1761,6 +1761,26 @@
               "contactSummary": "For further information or application assistance, contact the Finishing Trades Institute of Western and Central New York at (716) 565-0112."
             }
           ]
+        },
+        {
+          "programAk": 149882,
+          "sponsorName": "AVID NYC Corp.",
+          "tradeName": "Painter, Decorator & Paperhanger",
+          "addressLine1": "20 Crescent Street",
+          "addressLine2": null,
+          "addressCity": "Brooklyn",
+          "addressState": "NY",
+          "addressPostalCode": "11208",
+          "region": "New York City",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-07-09",
+          "programGroupType": "Individual - Non Joint",
+          "programApproach": "Time",
+          "programLength": 36,
+          "ratio": "1:1,1:3",
+          "socCode": "47-2141.00",
+          "socTitle": "Painters, Construction and Maintenance",
+          "opportunities": []
         }
       ]
     }

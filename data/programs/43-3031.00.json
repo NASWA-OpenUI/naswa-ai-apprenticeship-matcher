@@ -1,12 +1,11 @@
 {
   "socCode": "43-3031.00",
   "socTitle": "Bookkeeping, Accounting, and Auditing Clerks",
-  "programCount": 4,
+  "programCount": 3,
   "regions": [
     "Long Island",
     "Mohawk Valley",
-    "New York City",
-    "Southern Tier"
+    "New York City"
   ],
   "onet": {
     "socCode": "43-3031.00",
@@ -1096,7 +1095,7 @@
       "tradeName": "Junior Accountant",
       "displayTradeName": "Junior Accountant",
       "description": "A Junior Accountant keeps track of a business’s day-to-day finances and helps prepare basic financial records. They enter invoices, record payments, check receipts, update spreadsheets, reconcile bank statements, and help with reports, budgets, and tax paperwork. Their work keeps money records accurate, bills and payroll on track, and businesses running smoothly.",
-      "programCount": 4,
+      "programCount": 3,
       "programs": [
         {
           "programAk": 4638,
@@ -1150,26 +1149,6 @@
           "region": "Mohawk Valley",
           "programStatus": "Probation",
           "programApprovalDate": "2025-05-06",
-          "programGroupType": "Individual - Non Joint",
-          "programApproach": "Time",
-          "programLength": 24,
-          "ratio": "1:1,1:1",
-          "socCode": "43-3031.00",
-          "socTitle": "Bookkeeping, Accounting, and Auditing Clerks",
-          "opportunities": []
-        },
-        {
-          "programAk": 16355,
-          "sponsorName": "Finger Lakes Community Newspaper, LLC",
-          "tradeName": "Junior Accountant",
-          "addressLine1": "109 N Cayuga St",
-          "addressLine2": null,
-          "addressCity": "Ithaca",
-          "addressState": "NY",
-          "addressPostalCode": "14850",
-          "region": "Southern Tier",
-          "programStatus": "Probation",
-          "programApprovalDate": "2026-02-26",
           "programGroupType": "Individual - Non Joint",
           "programApproach": "Time",
           "programLength": 24,

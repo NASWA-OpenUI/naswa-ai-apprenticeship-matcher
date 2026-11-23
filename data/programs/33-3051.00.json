@@ -1,10 +1,11 @@
 {
   "socCode": "33-3051.00",
   "socTitle": "Police and Sheriff's Patrol Officers",
-  "programCount": 2,
+  "programCount": 3,
   "regions": [
     "Capital Region",
-    "North Country"
+    "North Country",
+    "Southern Tier"
   ],
   "onet": {
     "socCode": "33-3051.00",
@@ -1207,8 +1208,8 @@
     {
       "tradeName": "Police Officer",
       "displayTradeName": "Police Officer",
-      "description": "A Police Officer enforces laws and responds to emergencies in the community. They patrol streets, answer calls, interview people, direct traffic, investigate crimes, write reports, and may make arrests. They spend much of the day on the move, in cars and on foot, dealing with people in tense situations. Their work helps keep people, property, and public spaces safer.",
-      "programCount": 2,
+      "description": "A Police Officer enforces laws and responds to emergencies in the community. They patrol streets, stop suspicious activity, investigate crimes, interview people, write reports, direct traffic, and may make arrests. They spend time both out in public and at a desk handling paperwork. Their work helps keep people, property, and public spaces safer and orderly.",
+      "programCount": 3,
       "programs": [
         {
           "programAk": 3662,
@@ -1222,7 +1223,7 @@
           "region": "North Country",
           "programStatus": "Probation",
           "programApprovalDate": "2026-05-07",
-          "programGroupType": "Individual - Non Joint",
+          "programGroupType": "Group - Non Joint",
           "programApproach": "Time",
           "programLength": 12,
           "ratio": "1:1,1:1",
@@ -1242,6 +1243,26 @@
           "region": "Capital Region",
           "programStatus": "Probation",
           "programApprovalDate": "2024-08-22",
+          "programGroupType": "Group - Non Joint",
+          "programApproach": "Time",
+          "programLength": 12,
+          "ratio": "1:1,1:1",
+          "socCode": "33-3051.00",
+          "socTitle": "Police and Sheriff's Patrol Officers",
+          "opportunities": []
+        },
+        {
+          "programAk": 126918,
+          "sponsorName": "SUNY Corning Community College/Southern Tier Law Enforcement Academy",
+          "tradeName": "Police Officer",
+          "addressLine1": "360 Daniel Zenker Dr",
+          "addressLine2": null,
+          "addressCity": "Horseheads",
+          "addressState": "NY",
+          "addressPostalCode": "14845",
+          "region": "Southern Tier",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-10-15",
           "programGroupType": "Group - Non Joint",
           "programApproach": "Time",
           "programLength": 12,

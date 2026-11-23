@@ -1,7 +1,7 @@
 {
   "socCode": "49-9051.00",
   "socTitle": "Electrical Power-Line Installers and Repairers",
-  "programCount": 18,
+  "programCount": 17,
   "regions": [
     "Central New York",
     "Finger Lakes",
@@ -1080,7 +1080,7 @@
       "tradeName": "Electrical (Outside) Line Worker",
       "displayTradeName": "Electrical (Outside) Line Worker",
       "description": "An outside Electrical Line Worker builds, repairs, and maintains overhead and underground power lines that carry electricity to homes and businesses. They climb poles, work from bucket trucks, replace wires, insulators, and transformers, and restore service after storms or outages. Their work keeps electrical systems running safely and power flowing where people need it.",
-      "programCount": 18,
+      "programCount": 17,
       "programs": [
         {
           "programAk": 1597,
@@ -1274,26 +1274,6 @@
           "region": "North Country",
           "programStatus": "Active",
           "programApprovalDate": "1994-12-01",
-          "programGroupType": "Individual - Non Joint",
-          "programApproach": "Time",
-          "programLength": 42,
-          "ratio": "1:1,1:2",
-          "socCode": "49-9051.00",
-          "socTitle": "Electrical Power-Line Installers and Repairers",
-          "opportunities": []
-        },
-        {
-          "programAk": 12308,
-          "sponsorName": "Salamanca Board Of Public Utilities",
-          "tradeName": "Electrical (Outside) Line Worker",
-          "addressLine1": "225 Wildwood Avenue",
-          "addressLine2": null,
-          "addressCity": "Salamanca",
-          "addressState": "NY",
-          "addressPostalCode": "14779",
-          "region": "Western New York",
-          "programStatus": "Active",
-          "programApprovalDate": "1993-08-10",
           "programGroupType": "Individual - Non Joint",
           "programApproach": "Time",
           "programLength": 42,

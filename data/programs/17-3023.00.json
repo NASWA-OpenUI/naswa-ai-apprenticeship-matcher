@@ -1,11 +1,12 @@
 {
   "socCode": "17-3023.00",
   "socTitle": "Electrical and Electronic Engineering Technologists and Technicians",
-  "programCount": 4,
+  "programCount": 5,
   "regions": [
     "Central New York",
     "Finger Lakes",
     "Mohawk Valley",
+    "North Country",
     "Southern Tier"
   ],
   "onet": {
@@ -1183,7 +1184,7 @@
     {
       "tradeName": "Calibration Technician(Electrical-Electronic)",
       "displayTradeName": "Calibration Technician (Electrical-Electronic)",
-      "description": "A Calibration Technician working with electrical and electronic equipment tests, adjusts, and fine-tunes meters, sensors, control panels, and other instruments. They use precise tools to compare readings, make corrections, replace faulty parts, and record results. Their work keeps machines accurate, equipment running properly, and workplaces safer.",
+      "description": "A Calibration Technician working with electrical and electronic equipment checks, adjusts, and tests instruments to make sure they measure correctly. They use meters, signal generators, and software to compare readings, find faults, replace small parts, and record results in reports. Their work keeps machines, control systems, and safety devices accurate, reliable, and running properly.",
       "programCount": 1,
       "programs": [
         {
@@ -1211,8 +1212,8 @@
     {
       "tradeName": "Instrument Technician",
       "displayTradeName": "Instrument Technician",
-      "description": "An Instrument Technician installs, tests, repairs, and calibrates devices that measure and control things like pressure, temperature, flow, and level in industrial systems. They work with sensors, valves, control panels, and wiring, using tools and test equipment to find faults and keep instruments accurate. Their work keeps machines, processes, and safety systems running properly.",
-      "programCount": 3,
+      "description": "An Instrument Technician installs, tests, calibrates, and repairs the devices that measure and control pressure, temperature, flow, and level in plants and buildings. They wire sensors, adjust control panels, trace faults, and replace worn parts using meters and hand tools. Their work keeps equipment running properly and systems safe, accurate, and efficient.",
+      "programCount": 4,
       "programs": [
         {
           "programAk": 4571,
@@ -1256,7 +1257,7 @@
         },
         {
           "programAk": 5972,
-          "sponsorName": "Constellation Energy Corporation",
+          "sponsorName": "Constellation Energy Generation LLC",
           "tradeName": "Instrument Technician",
           "addressLine1": "268 Lake Road",
           "addressLine2": null,
@@ -1266,6 +1267,26 @@
           "region": "Central New York",
           "programStatus": "Active",
           "programApprovalDate": "2018-09-25",
+          "programGroupType": "Individual - Joint",
+          "programApproach": "Time",
+          "programLength": 48,
+          "ratio": "1:1,1:1",
+          "socCode": "17-3023.00",
+          "socTitle": "Electrical and Electronic Engineering Technologists and Technicians",
+          "opportunities": []
+        },
+        {
+          "programAk": 13520,
+          "sponsorName": "Knowlton Technologies, Llc.",
+          "tradeName": "Instrument Technician",
+          "addressLine1": "213 Factory Street",
+          "addressLine2": null,
+          "addressCity": "Watertown",
+          "addressState": "NY",
+          "addressPostalCode": "13601",
+          "region": "North Country",
+          "programStatus": "Active",
+          "programApprovalDate": "2018-06-29",
           "programGroupType": "Individual - Joint",
           "programApproach": "Time",
           "programLength": 48,

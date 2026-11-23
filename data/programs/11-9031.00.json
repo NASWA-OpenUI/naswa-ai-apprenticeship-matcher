@@ -1,7 +1,7 @@
 {
   "socCode": "11-9031.00",
   "socTitle": "Education and Childcare Administrators, Preschool and Daycare",
-  "programCount": 1,
+  "programCount": 2,
   "regions": [
     "Capital Region"
   ],
@@ -1086,8 +1086,28 @@
       "tradeName": "Childcare Program Administrator/Director",
       "displayTradeName": "Childcare Program Administrator/Director",
       "description": "A Childcare Program Administrator/Director runs a daycare center, preschool, or after-school program. They hire and guide staff, set schedules, manage budgets and records, meet with families, and make sure classrooms follow safety rules and learning plans. Their work keeps programs organized, children cared for, and daily routines safe, reliable, and supportive for working families.",
-      "programCount": 1,
+      "programCount": 2,
       "programs": [
+        {
+          "programAk": 126914,
+          "sponsorName": "ANEW JAC",
+          "tradeName": "Childcare Program Administrator/Director",
+          "addressLine1": "99 Darwin Road",
+          "addressLine2": null,
+          "addressCity": "Cambridge",
+          "addressState": "NY",
+          "addressPostalCode": "12816",
+          "region": "Capital Region",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-09-24",
+          "programGroupType": "Group - Joint",
+          "programApproach": "Competency",
+          "programLength": null,
+          "ratio": "1:1,1:1",
+          "socCode": "11-9031.00",
+          "socTitle": "Education and Childcare Administrators, Preschool and Daycare",
+          "opportunities": []
+        },
         {
           "programAk": 127658,
           "sponsorName": "ANEW",

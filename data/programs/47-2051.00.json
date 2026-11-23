@@ -1219,7 +1219,61 @@
           "ratio": "1:1,1:4",
           "socCode": "47-2051.00",
           "socTitle": "Cement Masons and Concrete Finishers",
-          "opportunities": []
+          "opportunities": [
+            {
+              "id": "cement-masons-local-union-111-jatc-cement-mason-apprentice",
+              "sourceUrl": "https://dol.ny.gov/news/cement-masons-local-union-111-jatc",
+              "sourceTitle": "Cement Masons Local Union #111 JATC",
+              "jobTitle": "Cement Mason Apprentice",
+              "socCode": "47-2051.00",
+              "numberOfOpenings": 40,
+              "sponsorName": "Cement Masons Local Union #111 Joint Apprenticeship and Training Committee",
+              "unionName": "Cement Masons Local Union #111",
+              "locationSummary": "North Tonawanda and East Syracuse, NY; recruitment for the Central, Southern Tier, and Western regions",
+              "regions": [
+                "Central New York",
+                "Southern Tier",
+                "Western New York"
+              ],
+              "recruitmentStartDate": "2026-12-22",
+              "recruitmentEndDate": "2027-12-21",
+              "applicationStartDate": "2026-12-22",
+              "applicationEndDate": "2027-12-21",
+              "applicationMethods": [
+                "in_person_application"
+              ],
+              "applicationSummary": "Apply in person on site during the recruitment period. Applications are completed at the Local Union #111 office in North Tonawanda on Tuesdays and at the Syracuse location on Thursdays, both from 8:00 a.m. to 12:00 p.m.",
+              "applicationWebsite": null,
+              "applicationEmail": null,
+              "applicationPhone": null,
+              "applicationInPersonAddress": "Local Union #111, 111 Wales Avenue, North Tonawanda, NY 14150; 6075 Corporate Drive, Suite 3, East Syracuse, NY 13057",
+              "applicationMailingAddress": null,
+              "applicationHours": "8:00 a.m. to 12:00 p.m. every Tuesday in North Tonawanda and every Thursday in East Syracuse during the recruitment period.",
+              "applicationLimit": null,
+              "applicationLimitDetails": null,
+              "applicationFee": null,
+              "applicationFeeDetails": null,
+              "ageRequirement": "Must be at least 18 years old.",
+              "educationRequirement": "Must have a minimum of a 10th grade education.",
+              "residencyRequirement": null,
+              "transportationRequirement": "Must have reliable transportation to and from various job sites and required classes.",
+              "drugTestRequirement": "Must take and pass a drug test after selection and before enrollment; the sponsor pays the cost.",
+              "classRequirement": "Must be able to attend required classes at the approved school.",
+              "allRequirements": [
+                "Must be at least 18 years old.",
+                "Must have a minimum of a 10th grade education level.",
+                "Must be physically able to perform the work required, as determined by a verbal statement.",
+                "Must take and pass a drug test, at the expense of the sponsor, after selection and prior to enrollment in apprenticeship.",
+                "Must have reliable means of transportation to and from various job sites and required classes at the approved school."
+              ],
+              "requirementsSummary": "Applicants must be at least 18, have at least a 10th grade education, be physically able to do the work, pass a sponsor-paid drug test after selection, and have reliable transportation.",
+              "contactName": "Cement Masons Local Union #111",
+              "contactPhone": "(716) 695-1494",
+              "contactEmail": null,
+              "contactWebsite": null,
+              "contactSummary": "Contact Cement Masons Local Union #111 for further information at (716) 695-1494."
+            }
+          ]
         },
         {
           "programAk": 14899,

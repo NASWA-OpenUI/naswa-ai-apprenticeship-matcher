@@ -1,13 +1,12 @@
 {
   "socCode": "43-4051.00",
   "socTitle": "Customer Service Representatives",
-  "programCount": 5,
+  "programCount": 4,
   "regions": [
     "Capital Region",
     "Hudson Valley",
     "Mohawk Valley",
-    "North Country",
-    "Southern Tier"
+    "North Country"
   ],
   "onet": {
     "socCode": "43-4051.00",
@@ -976,7 +975,7 @@
       "tradeName": "Customer Service Representative",
       "displayTradeName": "Customer Service Representative",
       "description": "A Customer Service Representative helps people with questions, orders, billing issues, returns, and complaints. They answer phone calls, emails, or online chats, look up account details, explain policies, solve routine problems, and pass along tougher issues when needed. Their work keeps customers informed, services running smoothly, and business problems from growing.",
-      "programCount": 5,
+      "programCount": 4,
       "programs": [
         {
           "programAk": 2875,
@@ -1019,28 +1018,8 @@
           "opportunities": []
         },
         {
-          "programAk": 12645,
-          "sponsorName": "Finger Lakes Community Newspaper, LLC",
-          "tradeName": "Customer Service Representative",
-          "addressLine1": "109 N Cayuga St",
-          "addressLine2": null,
-          "addressCity": "Ithaca",
-          "addressState": "NY",
-          "addressPostalCode": "14850",
-          "region": "Southern Tier",
-          "programStatus": "Probation",
-          "programApprovalDate": "2026-02-26",
-          "programGroupType": "Individual - Non Joint",
-          "programApproach": "Time",
-          "programLength": 12,
-          "ratio": "1:1,1:1",
-          "socCode": "43-4051.00",
-          "socTitle": "Customer Service Representatives",
-          "opportunities": []
-        },
-        {
           "programAk": 13922,
-          "sponsorName": "Axed Wholesale Inc.",
+          "sponsorName": "Axed Wholesale Inc. DBA 1-800-RADIATOR & A/C of Mount Vernon",
           "tradeName": "Customer Service Representative",
           "addressLine1": "222 Washington Street, 2nd Floor",
           "addressLine2": null,

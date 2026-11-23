@@ -8,7 +8,6 @@
     "Finger Lakes",
     "Hudson Valley",
     "Long Island",
-    "Mohawk Valley",
     "New York City",
     "North Country",
     "Southern Tier",
@@ -1173,7 +1172,7 @@
     {
       "tradeName": "Pipefitter",
       "displayTradeName": "Pipefitter",
-      "description": "A Pipefitter installs, cuts, threads, joins, and repairs the heavy-duty pipes that carry water, steam, chemicals, fuel, or air in buildings and industrial sites. They read blueprints, fit valves and pumps, test for leaks, and use welding or other tools to make tight connections. Their work keeps vital systems running safely and reliably.",
+      "description": "A Pipefitter installs, assembles, and repairs the pipes, valves, and fittings that carry steam, water, chemicals, and gases in buildings and industrial sites. They measure and cut pipe, thread and weld joints, read blueprints, and test systems for leaks and pressure. Their work keeps heating, cooling, and production systems running safely and reliably.",
       "programCount": 5,
       "programs": [
         {
@@ -1281,7 +1280,7 @@
     {
       "tradeName": "Plant Maintenance-Pipefitter",
       "displayTradeName": "Plant Maintenance-Pipefitter",
-      "description": "A Plant Maintenance-Pipefitter installs, repairs, and maintains the pipes, valves, pumps, and fittings that carry water, steam, air, gas, and chemicals through a factory or industrial plant. They cut and thread pipe, read blueprints, weld or bolt parts together, and fix leaks or worn equipment. Their work keeps plant systems running safely and reliably.",
+      "description": "A Plant Maintenance-Pipefitter installs, repairs, and replaces the pipes, valves, pumps, and fittings that carry water, steam, air, gas, and chemicals through a plant. They measure and cut pipe, weld or bolt sections together, fix leaks, and test systems during shutdowns and daily maintenance. Their work keeps industrial equipment running safely and reliably.",
       "programCount": 3,
       "programs": [
         {
@@ -1347,38 +1346,10 @@
       ]
     },
     {
-      "tradeName": "Plant Maintenance-Plumber and Steamfitter",
-      "displayTradeName": "Plant Maintenance-Plumber and Steamfitter",
-      "description": "A Plant Maintenance-Plumber and Steamfitter installs, repairs, and maintains the pipes, valves, drains, boilers, and steam systems in factories, hospitals, schools, and other large buildings. They weld or thread pipe, replace worn parts, fix leaks, and test systems to keep water, heat, and steam flowing safely and equipment running properly.",
-      "programCount": 1,
-      "programs": [
-        {
-          "programAk": 11834,
-          "sponsorName": "Mvhs Inc",
-          "tradeName": "Plant Maintenance-Plumber and Steamfitter",
-          "addressLine1": "111 Hospital Drive",
-          "addressLine2": null,
-          "addressCity": "Utica",
-          "addressState": "NY",
-          "addressPostalCode": "13502",
-          "region": "Mohawk Valley",
-          "programStatus": "Probation",
-          "programApprovalDate": "2025-03-20",
-          "programGroupType": "Individual - Non Joint",
-          "programApproach": "Time",
-          "programLength": 60,
-          "ratio": "1:1,1:1",
-          "socCode": "47-2152.00",
-          "socTitle": "Plumbers, Pipefitters, and Steamfitters",
-          "opportunities": []
-        }
-      ]
-    },
-    {
       "tradeName": "Plumber",
       "displayTradeName": "Plumber",
-      "description": "A Plumber installs, repairs, and maintains the pipes, drains, fixtures, and water heating systems that move water and waste through homes, buildings, and job sites. They cut and join pipe, clear blockages, test for leaks, and fit sinks, toilets, showers, and boilers. Their work keeps water flowing safely and buildings clean, dry, and working properly.",
-      "programCount": 26,
+      "description": "A Plumber installs, repairs, and maintains the pipes, drains, fixtures, and appliances that carry water, gas, and waste in homes, businesses, and other buildings. They cut and join pipe, clear clogs, fix leaks, test systems, and fit sinks, toilets, tubs, and water heaters. Their work keeps water flowing, waste moving out, and buildings safe and working properly.",
+      "programCount": 27,
       "programs": [
         {
           "programAk": 177,
@@ -1444,7 +1415,7 @@
           "programAk": 1644,
           "sponsorName": "Advanced Plumbing, Mechanical And Sprinkler Corp",
           "tradeName": "Plumber",
-          "addressLine1": "123 50Th St",
+          "addressLine1": "162 26th Street",
           "addressLine2": null,
           "addressCity": "Brooklyn",
           "addressState": "NY",
@@ -1761,26 +1732,6 @@
           "opportunities": []
         },
         {
-          "programAk": 15662,
-          "sponsorName": "Stanley Lewis Plumbing & Heating Corp",
-          "tradeName": "Plumber",
-          "addressLine1": "749 Prospect Place",
-          "addressLine2": null,
-          "addressCity": "Brooklyn",
-          "addressState": "NY",
-          "addressPostalCode": "11216",
-          "region": "New York City",
-          "programStatus": "Probation",
-          "programApprovalDate": "2025-10-23",
-          "programGroupType": "Individual - Non Joint",
-          "programApproach": "Time",
-          "programLength": 60,
-          "ratio": "1:1,1:3",
-          "socCode": "47-2152.00",
-          "socTitle": "Plumbers, Pipefitters, and Steamfitters",
-          "opportunities": []
-        },
-        {
           "programAk": 16179,
           "sponsorName": "Plumbers Local Union #1 Jatc",
           "tradeName": "Plumber",
@@ -1824,11 +1775,11 @@
           "programAk": 17076,
           "sponsorName": "N.J. Graham INC.",
           "tradeName": "Plumber",
-          "addressLine1": "39 highland drive",
+          "addressLine1": "8767 State Route 17c",
           "addressLine2": null,
-          "addressCity": "Apalachin",
+          "addressCity": "Endicott",
           "addressState": "NY",
-          "addressPostalCode": "13732",
+          "addressPostalCode": "13760",
           "region": "Southern Tier",
           "programStatus": "Probation",
           "programApprovalDate": "2026-02-26",
@@ -2088,13 +2039,53 @@
               "contactSummary": "Call Plumbers & Steamfitters, Local Union #22 at (716) 668-8500 for further information."
             }
           ]
+        },
+        {
+          "programAk": 38010,
+          "sponsorName": "PRESTIGE PLUMBING & HEATING INC.",
+          "tradeName": "Plumber",
+          "addressLine1": "26 Johnson St",
+          "addressLine2": null,
+          "addressCity": "Staten Island",
+          "addressState": "NY",
+          "addressPostalCode": "10309",
+          "region": "New York City",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-08-21",
+          "programGroupType": "Individual - Non Joint",
+          "programApproach": "Time",
+          "programLength": 60,
+          "ratio": "1:1,1:3",
+          "socCode": "47-2152.00",
+          "socTitle": "Plumbers, Pipefitters, and Steamfitters",
+          "opportunities": []
+        },
+        {
+          "programAk": 194329,
+          "sponsorName": "Lady Liberty Contracting Corp",
+          "tradeName": "Plumber",
+          "addressLine1": "140 50th Street",
+          "addressLine2": null,
+          "addressCity": "Brooklyn",
+          "addressState": "NY",
+          "addressPostalCode": "11232",
+          "region": "New York City",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-08-13",
+          "programGroupType": "Individual - Non Joint",
+          "programApproach": "Time",
+          "programLength": 60,
+          "ratio": "1:1,1:3",
+          "socCode": "47-2152.00",
+          "socTitle": "Plumbers, Pipefitters, and Steamfitters",
+          "opportunities": []
         }
       ]
     },
     {
       "tradeName": "Plumber and Pipefitter",
       "displayTradeName": "Plumber and Pipefitter",
-      "description": "A Plumber and Pipefitter installs, repairs, and maintains pipes, fixtures, and systems that carry water, gas, steam, and waste through buildings and industrial sites. They cut and join pipe, fit valves, connect sinks and boilers, test for leaks, and troubleshoot problems. Their work keeps water flowing, waste moving, and heating and piping systems running safely.",
+      "description": "A Plumber and Pipefitter installs, repairs, and tests water, gas, heating, and cooling pipes in homes, buildings, and industrial sites. They cut and join pipe, fit valves and fixtures, read plans, and troubleshoot leaks or pressure problems using hand and power tools. Their work keeps water flowing, waste moving, and building systems running safely.",
       "programCount": 13,
       "programs": [
         {
@@ -2355,66 +2346,14 @@
           "ratio": "1:1,1:3",
           "socCode": "47-2152.00",
           "socTitle": "Plumbers, Pipefitters, and Steamfitters",
-          "opportunities": [
-            {
-              "id": "plumbers-steamfitters-local-union-7-jac-plumber-and-pipefitter-apprentice",
-              "sourceUrl": "https://dol.ny.gov/news/plumbers-steamfitters-local-union-7-jac",
-              "sourceTitle": "Plumbers & Steamfitters Local Union #7 JAC",
-              "jobTitle": "Plumber and Pipefitter Apprentice",
-              "socCode": "47-2152.00",
-              "numberOfOpenings": 5,
-              "sponsorName": "Plumbers & Steamfitters Local Union #7 Joint Apprenticeship and Training Committee",
-              "unionName": "Plumbers & Steamfitters Local Union #7",
-              "locationSummary": "Latham, NY area",
-              "regions": [
-                "Capital Region"
-              ],
-              "recruitmentStartDate": "2025-10-01",
-              "recruitmentEndDate": "2026-09-30",
-              "applicationStartDate": "2025-10-01",
-              "applicationEndDate": "2026-09-01",
-              "applicationMethods": [
-                "in_person_application"
-              ],
-              "applicationSummary": "Obtain applications in person at Local Union #7, 18 Avis Drive, Latham, NY, on the first Thursday of each month from 9:00 a.m. to 4:00 p.m. during the recruitment period. Applications must be received by September 1, 2026.",
-              "applicationWebsite": null,
-              "applicationEmail": null,
-              "applicationPhone": null,
-              "applicationInPersonAddress": "Local Union #7, 18 Avis Drive, Latham, NY 12110",
-              "applicationMailingAddress": null,
-              "applicationHours": "9:00 a.m. to 4:00 p.m. the first Thursday of every month, excluding legal holidays, during the recruitment period",
-              "applicationLimit": null,
-              "applicationLimitDetails": null,
-              "applicationFee": null,
-              "applicationFeeDetails": null,
-              "ageRequirement": "Applicants must be at least 18 years old.",
-              "educationRequirement": "Must have a high school diploma or a high school equivalency diploma such as GED or TASC.",
-              "residencyRequirement": null,
-              "transportationRequirement": null,
-              "drugTestRequirement": "Applicants must be physically able to perform the work as determined by a physical exam and drug testing after selection and prior to enrollment, at the sponsor's expense.",
-              "classRequirement": null,
-              "allRequirements": [
-                "Must be at least 18 years old.",
-                "Must have a high school diploma or a high school equivalency diploma (such as TASC or GED).",
-                "Must be physically able to perform the work required as determined by a physical exam and drug testing after selection and prior to enrollment in apprenticeship, at the expense of the sponsor.",
-                "Must take and pass the Wonderlic Basic Skills aptitude test and score 50 or higher on the exam to be interviewed.",
-                "Must provide DD Form 214, Certificate of Release or Discharge from Active Duty, if applicable, after an offer of employment."
-              ],
-              "requirementsSummary": "Applicants must be 18 or older, have a high school diploma or equivalent, pass the Wonderlic Basic Skills test with a score of 50 or higher, and complete a physical exam and drug test after selection.",
-              "contactName": "Plumbers & Steamfitters Local Union #7",
-              "contactPhone": "(518) 785-9844 or (518) 785-9808 Ext 22",
-              "contactEmail": null,
-              "contactWebsite": null,
-              "contactSummary": "Contact Plumbers & Steamfitters Local Union #7 for further information at (518) 785-9844 or (518) 785-9808 Ext 22."
-            }
-          ]
+          "opportunities": []
         }
       ]
     },
     {
       "tradeName": "Plumber and Steamfitter",
       "displayTradeName": "Plumber and Steamfitter",
-      "description": "A Plumber and Steamfitter installs, repairs, and maintains water pipes, drains, fixtures, boilers, and steam or heating lines in homes, buildings, and industrial sites. They cut and join pipe, test for leaks, read plans, and fit valves, pumps, and equipment. Their work keeps water, heat, and pressure systems running safely and reliably.",
+      "description": "A Plumber and Steamfitter installs, repairs, and maintains pipes, fixtures, boilers, and heating or cooling systems in homes, buildings, and industrial sites. They cut and join pipe, test for leaks, fit valves and pumps, and connect water, gas, and steam lines. Their work keeps water flowing, heat working, and buildings safe and usable.",
       "programCount": 12,
       "programs": [
         {
@@ -2850,11 +2789,11 @@
           "programAk": 16197,
           "sponsorName": "Plumbers And Pipefitters Jac Lo. #112 Northern Zone",
           "tradeName": "Plumber and Steamfitter",
-          "addressLine1": "11 Griswold Street",
+          "addressLine1": "110 Dry Road",
           "addressLine2": null,
-          "addressCity": "Binghamton",
+          "addressCity": "Oriskany",
           "addressState": "NY",
-          "addressPostalCode": "13904",
+          "addressPostalCode": "13424",
           "region": "Southern Tier",
           "programStatus": "Active",
           "programApprovalDate": "1986-03-13",
@@ -2866,15 +2805,15 @@
           "socTitle": "Plumbers, Pipefitters, and Steamfitters",
           "opportunities": [
             {
-              "id": "plumbers-and-pipefitters-binghamton-lu-112-northern-zone-0-plumber-and-steamfitter-apprentice",
-              "sourceUrl": "https://dol.ny.gov/news/plumbers-and-pipefitters-binghamton-lu-112-northern-zone-0",
+              "id": "plumbers-and-pipefitters-binghamton-lu-112-northern-zone-plumber-and-steamfitter-apprentice",
+              "sourceUrl": "https://dol.ny.gov/ap/plumbers-and-pipefitters-binghamton-lu-112-northern-zone",
               "sourceTitle": "Plumbers and Pipefitters Binghamton LU #112 (Northern Zone)",
               "jobTitle": "Plumber and Steamfitter Apprentice",
               "socCode": "47-2152.00",
               "numberOfOpenings": 4,
               "sponsorName": "Plumber-Pipefitters JAC Lo. #112 (Northern Zone)",
               "unionName": "Local Union #112",
-              "locationSummary": "Central, Mohawk Valley, and North Country regions of New York",
+              "locationSummary": "Oriskany, NY; applications accepted for the Central, Mohawk Valley, and North Country regions",
               "regions": [
                 "Central New York",
                 "Mohawk Valley",
@@ -2888,38 +2827,39 @@
                 "online_application",
                 "in_person_application"
               ],
-              "applicationSummary": "Apply online at ualocal112.org or pick up and submit an application in person at Local Union #112, Northern Zone Office in Oriskany during the first working Wednesday of each month. Applications must be received by April 7, 2027.",
+              "applicationSummary": "Apply online at the Local 112 website or pick up and submit an application in person at the Northern Zone office during the recruitment period. Applications must be received by April 7, 2027.",
               "applicationWebsite": "https://www.ualocal112.org",
               "applicationEmail": null,
               "applicationPhone": null,
               "applicationInPersonAddress": "Local Union #112, Northern Zone Office, 110 Dry Road, Oriskany, NY 13424",
               "applicationMailingAddress": null,
-              "applicationHours": "8:30 a.m. to 4:00 p.m. on the first working Wednesday of each month during the recruitment period, excluding legal holidays",
+              "applicationHours": "In person: first working Wednesday of each month, 8:30 a.m. to 4:00 p.m., excluding legal holidays, during the recruitment period. Online applications may be completed anytime during the recruitment period.",
               "applicationLimit": null,
               "applicationLimitDetails": null,
               "applicationFee": null,
               "applicationFeeDetails": null,
-              "ageRequirement": "Must be at least 18 years old at time of employment.",
-              "educationRequirement": "Must have a high school diploma or high school equivalency diploma such as TASC or GED.",
+              "ageRequirement": "Must be at least 18 years old at the time of employment and sign an affidavit confirming this.",
+              "educationRequirement": "Must have a high school diploma or high school equivalency diploma such as TASC or GED, recognized by local school authorities, and sign an affidavit confirming it.",
               "residencyRequirement": null,
-              "transportationRequirement": "Must have reliable transportation to and from various job sites and required classes.",
-              "drugTestRequirement": "Must pass a physical examination and drug test after selection and before enrollment; cost paid by the sponsor.",
-              "classRequirement": "Must attend required classes at the approved school and sign a scholarship loan agreement for related instruction classes if accepted.",
+              "transportationRequirement": "Must have reliable transportation to and from various job sites and required classes at the approved school.",
+              "drugTestRequirement": "Must pass a physical examination and a drug test, at the sponsor's expense, after selection and before enrollment.",
+              "classRequirement": "Must attend related instruction classes at the approved school and sign a scholarship loan agreement if accepted to the program.",
               "allRequirements": [
-                "Must be at least 18 years old at time of employment and sign an affidavit attesting to this. Proof may be required after selection and prior to enrollment in apprenticeship.",
-                "Must have a high school diploma or a high school equivalency diploma (such as TASC or GED), as recognized by local school authorities, and sign an affidavit attesting to this. Proof may be required.",
-                "Must pass a physical examination and a drug test, at the expense of the sponsor, after selection and prior to enrollment in apprenticeship.",
-                "Must sign an affidavit stating that they are physically able to do the work of a Plumber and Steamfitter, which may include working regularly at varying heights and in hot and cold temperatures indoors and outdoors.",
+                "Must be at least 18 years old at the time of employment and sign an affidavit attesting to this; proof may be required after selection and prior to enrollment.",
+                "Must have a high school diploma or high school equivalency diploma (such as TASC or GED), recognized by local school authorities, and sign an affidavit attesting to this; proof may be required.",
+                "Must pass a physical examination and a drug test, at the sponsor's expense, after selection and prior to enrollment.",
+                "Must sign an affidavit stating that they are physically able to do the work of a Plumber and Steamfitter.",
+                "Must be able to work regularly at varying heights and in hot and cold temperatures, both indoors and outdoors.",
                 "Must have reliable transportation to and from various job sites and required classes at the approved school.",
-                "Must provide DD-214, Certificate of Release or Discharge from Active Duty, if applicable, after selection and prior to enrollment in apprenticeship.",
-                "Must sign a scholarship loan agreement in conjunction with related instruction classes, if accepted to the program."
+                "Must provide DD-214, Certificate of Release or Discharge from Active Duty, if applicable, after selection and prior to enrollment.",
+                "Must sign a scholarship loan agreement in conjunction with related instruction classes if accepted to the program."
               ],
-              "requirementsSummary": "Applicants must be 18 or older, have a high school diploma or equivalent, pass a physical and drug test, and have reliable transportation. Additional affidavits and documents may be required after selection.",
+              "requirementsSummary": "Applicants must be at least 18, have a high school diploma or equivalency, pass a physical and drug test, and be able to handle the work conditions. Reliable transportation and related classes are required.",
               "contactName": "Plumber-Pipefitters JAC Lo. #112",
               "contactPhone": "(607) 723-9593 or (607) 772-0344",
               "contactEmail": null,
-              "contactWebsite": null,
-              "contactSummary": "For more information, contact the Plumber-Pipefitters JAC Lo. #112 by phone."
+              "contactWebsite": "https://www.ualocal112.org",
+              "contactSummary": "Plumber-Pipefitters JAC Lo. #112 can answer questions by phone at (607) 723-9593 or (607) 772-0344."
             }
           ]
         },
@@ -2948,7 +2888,7 @@
     {
       "tradeName": "Sprinkler Fitter",
       "displayTradeName": "Sprinkler Fitter",
-      "description": "A Sprinkler Fitter installs, tests, repairs, and maintains fire sprinkler systems in buildings. They measure and cut pipe, hang it from ceilings, connect valves and sprinkler heads, and check water pressure to make sure the system works properly. Their work helps control fires quickly and keeps buildings and the people inside safer.",
+      "description": "A Sprinkler Fitter installs, repairs, and tests fire sprinkler systems in buildings. They measure and cut pipe, hang and connect it overhead, fit sprinkler heads and valves, and check water flow and pressure to make sure the system works. Their work helps protect people, buildings, and equipment by making fires easier to control.",
       "programCount": 9,
       "programs": [
         {
@@ -3136,7 +3076,7 @@
     {
       "tradeName": "Steamfitter",
       "displayTradeName": "Steamfitter",
-      "description": "A Steamfitter installs, repairs, and maintains the pipes, valves, and fittings that carry steam, gas, water, and other fluids in buildings and industrial sites. They measure and cut pipe, weld or bolt sections together, test for leaks, and troubleshoot systems. Their work keeps heating, cooling, and production equipment running safely and reliably.",
+      "description": "A Steamfitter installs, assembles, and repairs pipe systems that carry steam, hot water, gases, and other fluids in buildings and industrial sites. They read blueprints, cut and thread pipe, weld joints, fit valves, and test systems for leaks and pressure. Their work keeps heating, cooling, and production systems running safely and reliably.",
       "programCount": 9,
       "programs": [
         {
@@ -3179,60 +3119,63 @@
           "socTitle": "Plumbers, Pipefitters, and Steamfitters",
           "opportunities": [
             {
-              "id": "plumbers-steamfitters-lu-22-jac-western-ny-4-steamfitter-apprentice",
+              "id": "plumbers-steamfitters-lu-22-jac-western-ny-4-plumber-apprentice",
               "sourceUrl": "https://dol.ny.gov/news/plumbers-steamfitters-lu-22-jac-western-ny-4",
               "sourceTitle": "Plumbers & Steamfitters LU #22 JAC of Western NY",
-              "jobTitle": "Steamfitter Apprentice",
+              "jobTitle": "Plumber Apprentice",
               "socCode": "47-2152.00",
               "numberOfOpenings": 15,
               "sponsorName": "Joint Apprenticeship and Training Committee for Plumbers & Steamfitters, Local Union #22",
-              "unionName": "Local Union #22",
-              "locationSummary": "Finger Lakes and Western New York regions",
+              "unionName": "Plumbers & Steamfitters, Local Union #22",
+              "locationSummary": "West Seneca, NY; openings cover the Finger Lakes and Western regions of New York",
               "regions": [
                 "Finger Lakes",
                 "Western New York"
               ],
-              "recruitmentStartDate": "2026-01-13",
-              "recruitmentEndDate": "2027-01-12",
-              "applicationStartDate": "2026-01-13",
-              "applicationEndDate": "2027-01-12",
+              "recruitmentStartDate": "2027-01-05",
+              "recruitmentEndDate": "2028-01-04",
+              "applicationStartDate": "2027-01-05",
+              "applicationEndDate": "2028-01-04",
               "applicationMethods": [
                 "in_person_application",
                 "mail_application"
               ],
-              "applicationSummary": "Obtain an application in person at Plumbers & Steamfitters Local Union #22 in West Seneca on the second Tuesday of each month, then return it by mail or in person.",
+              "applicationSummary": "Obtain applications in person at Local Union #22 in West Seneca on the first Tuesday of each month from 9:00 a.m. to 5:00 p.m. during the recruitment period. Completed applications may be returned by mail or in person, including by drop box.",
               "applicationWebsite": null,
               "applicationEmail": null,
               "applicationPhone": null,
               "applicationInPersonAddress": "Plumbers & Steamfitters, Local Union #22, 120 Gardenville Parkway, West Seneca, NY 14224",
               "applicationMailingAddress": "Plumbers & Steamfitters, Local Union #22, 120 Gardenville Parkway, West Seneca, NY 14224",
-              "applicationHours": "9:00 a.m. to 5:00 p.m. on the second Tuesday of each month, excluding legal holidays, during the recruitment period",
+              "applicationHours": "Applications can be obtained in person from 9:00 a.m. to 5:00 p.m. on the first Tuesday of each month, excluding legal holidays, during the recruitment period. The drop box is available 24 hours per day, seven days a week.",
               "applicationLimit": null,
               "applicationLimitDetails": null,
               "applicationFee": null,
               "applicationFeeDetails": null,
               "ageRequirement": "Must be at least 18 years old.",
-              "educationRequirement": "Must have a high school diploma or a high school equivalency diploma such as GED or TASC.",
-              "residencyRequirement": "Must live in Cattaraugus, Chautauqua, Erie, Niagara, or Wyoming Counties; certain townships in Genesee County (Alabama, Oakfield, Elba, Pembroke, Batavia, Darien, Alexander); certain townships in Orleans County (Yates, Ridgeway, Shelby); or certain townships in Allegany County (Allen, Alma, Amity, Angelica, Belfast, Bolivar, Caneadea, Centerville, Clarksville, Cuba, Friendship, Genesee, Granger, Hume, New Hudson, Rushford, Scio, Wirt).",
-              "transportationRequirement": "Must have reliable transportation to and from job sites and required classes, and must possess a valid New York State driver’s license to operate company vehicles.",
-              "drugTestRequirement": "Must pass a drug test at the sponsor’s expense after selection and before enrollment.",
-              "classRequirement": "Must attend required classes at the approved school.",
+              "educationRequirement": "Must have a high school diploma or a high school equivalency diploma such as TASC or GED.",
+              "residencyRequirement": "Must reside in Cattaraugus, Chautauqua, Erie, Niagara, or Wyoming Counties; certain townships in Genesee County; certain townships in Orleans County; or certain townships in Allegany County.",
+              "transportationRequirement": "Must have a valid New York State driver's license and reliable transportation to job sites and required classes.",
+              "drugTestRequirement": "Must pass a drug test at the sponsor's expense after selection and before enrollment.",
+              "classRequirement": "Must be able to attend required classes at the approved school.",
               "allRequirements": [
                 "Must be at least 18 years old.",
-                "Must have a high school diploma or a high school equivalency diploma (such as TASC or GED).",
-                "Must provide a signed statement from a personal physician attesting that the applicant can physically perform the duties of a Steamfitter.",
-                "Must possess a valid New York State driver’s license in order to operate company vehicles.",
+                "Must have a high school diploma or a high school equivalency diploma such as TASC or GED.",
+                "Must provide a signed statement from a personal physician attesting that the applicant can physically perform the duties of a plumber.",
+                "Must possess a valid New York State driver's license in order to operate company vehicles.",
                 "Must have reliable means of transportation to and from various job sites and required classes at the approved school.",
-                "Must have residency in Cattaraugus, Chautauqua, Erie, Niagara, and Wyoming Counties; in Genesee County, the townships of Alabama, Oakfield, Elba, Pembroke, Batavia, Darien, and Alexander; in Orleans County, the townships of Yates, Ridgeway, and Shelby; and in Allegany County, the townships of Allen, Alma, Amity, Angelica, Belfast, Bolivar, Caneadea, Centerville, Clarksville, Cuba, Friendship, Genesee, Granger, Hume, New Hudson, Rushford, Scio, and Wirt.",
-                "Must pass a drug test, at the expense of the sponsor, after selection and prior to enrollment in the apprenticeship program.",
-                "Must take and pass Work Keys Applied Mathematics, Workplace Documents, and Graphic Literacy assessment tests with a minimum score of four out of seven in each category."
+                "Must have residency in Cattaraugus, Chautauqua, Erie, Niagara, and Wyoming Counties.",
+                "In Genesee County, must reside in the townships of Alabama, Oakfield, Elba, Pembroke, Batavia, Darien, or Alexander.",
+                "In Orleans County, must reside in the townships of Yates, Ridgeway, or Shelby.",
+                "In Allegany County, must reside in the townships of Allen, Alma, Amity, Angelica, Belfast, Bolivar, Caneadea, Centerville, Clarksville, Cuba, Friendship, Genesee, Granger, Hume, New Hudson, Rushford, Scio, or Wirt.",
+                "Must pass a drug test at the sponsor's expense after selection and prior to enrollment in the apprenticeship program.",
+                "Must take and pass Work Keys Applied Mathematics, Workplace Documents, and Graphic Literacy assessment tests with a minimum score of four out of seven in each category to be selected for an interview."
               ],
-              "requirementsSummary": "Applicants must be 18+, have a high school diploma or HSE, live in the specified service area, have a valid NYS driver’s license and reliable transportation, pass a drug test, and score at least 4 on each required Work Keys test.",
+              "requirementsSummary": "Applicants must be 18 or older, have a high school diploma or equivalent, hold a valid NYS driver's license, have reliable transportation, live in the listed counties/townships, pass a drug test, and score at least 4 on required Work Keys assessments.",
               "contactName": "Plumbers & Steamfitters, Local Union #22",
               "contactPhone": "(716) 668-8500",
               "contactEmail": null,
               "contactWebsite": null,
-              "contactSummary": "Call Plumbers & Steamfitters Local Union #22 for more information."
+              "contactSummary": "Contact Local Union #22 at (716) 668-8500 for further information."
             }
           ]
         },

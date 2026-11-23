@@ -1,8 +1,9 @@
 {
   "socCode": "39-1022.00",
   "socTitle": "First-Line Supervisors of Personal Service Workers",
-  "programCount": 4,
+  "programCount": 5,
   "regions": [
+    "Capital Region",
     "Finger Lakes",
     "North Country",
     "Western New York"
@@ -1033,7 +1034,7 @@
       "tradeName": "Direct Support Professional (DSP) Supervisor",
       "displayTradeName": "Direct Support Professional (DSP) Supervisor",
       "description": "A Direct Support Professional Supervisor leads staff who help people with disabilities or daily living needs at home, at work, or in community programs. They make schedules, train workers, handle problems, check care plans, and step in to support clients when needed. Their work keeps services organized, safe, and reliable for the people receiving care.",
-      "programCount": 4,
+      "programCount": 5,
       "programs": [
         {
           "programAk": 7332,
@@ -1107,6 +1108,26 @@
           "region": "Finger Lakes",
           "programStatus": "Probation",
           "programApprovalDate": "2025-06-12",
+          "programGroupType": "Individual - Non Joint",
+          "programApproach": "Time",
+          "programLength": 12,
+          "ratio": "1:1,1:1",
+          "socCode": "39-1022.00",
+          "socTitle": "First-Line Supervisors of Personal Service Workers",
+          "opportunities": []
+        },
+        {
+          "programAk": 126899,
+          "sponsorName": "Living Resources",
+          "tradeName": "Direct Support Professional (DSP) Supervisor",
+          "addressLine1": "300 Washington Ave Ext",
+          "addressLine2": null,
+          "addressCity": "Albany",
+          "addressState": "NY",
+          "addressPostalCode": "12203",
+          "region": "Capital Region",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-10-20",
           "programGroupType": "Individual - Non Joint",
           "programApproach": "Time",
           "programLength": 12,

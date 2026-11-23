@@ -1,7 +1,7 @@
 {
   "socCode": "49-9021.00",
   "socTitle": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
-  "programCount": 22,
+  "programCount": 24,
   "regions": [
     "Capital Region",
     "Central New York",
@@ -1186,8 +1186,8 @@
     {
       "tradeName": "Heating, Ventilation and Air Conditioning Mechanic",
       "displayTradeName": "Heating, Ventilation, and Air Conditioning Mechanic",
-      "description": "A Heating, Ventilation, and Air Conditioning Mechanic installs, tests, repairs, and maintains furnaces, air conditioners, heat pumps, ventilation fans, and duct systems in homes and buildings. They handle tools, wiring, pipes, and gauges to find problems and keep equipment working properly. Their work keeps indoor air comfortable, systems efficient, and buildings safe to use.",
-      "programCount": 19,
+      "description": "A Heating, Ventilation, and Air Conditioning Mechanic installs, repairs, and maintains furnaces, air conditioners, ventilation systems, and thermostats in homes and buildings. They connect pipes and wiring, test airflow and temperature, replace worn parts, and troubleshoot breakdowns using tools and meters. Their work keeps indoor spaces comfortable, equipment running, and air systems safe and efficient.",
+      "programCount": 20,
       "programs": [
         {
           "programAk": 627,
@@ -1309,15 +1309,15 @@
           "socTitle": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
           "opportunities": [
             {
-              "id": "sheet-metal-jatc-rochester-lu-46-0-heating-ventilation-air-conditioning-mechanic-apprentice",
-              "sourceUrl": "https://dol.ny.gov/news/sheet-metal-jatc-rochester-lu-46-0",
+              "id": "sheet-metal-jatc-rochester-lu46-heating-ventilation-air-conditioning-mechanic-apprentice",
+              "sourceUrl": "https://dol.ny.gov/ap/sheet-metal-jatc-rochester-lu46",
               "sourceTitle": "Sheet Metal JATC of Rochester LU #46",
               "jobTitle": "Heating, Ventilation & Air Conditioning Mechanic Apprentice",
               "socCode": "49-9021.00",
               "numberOfOpenings": 10,
-              "sponsorName": "Joint Apprenticeship and Training Committee (JATC) for Sheet Metal Workers of Rochester, Local Union #46",
-              "unionName": "Sheet Metal Workers of Rochester, Local Union #46",
-              "locationSummary": "Rochester, NY area; applicants must live within the Local Union #46 jurisdiction.",
+              "sponsorName": "Joint Apprenticeship and Training Committee for Sheet Metal Workers of Rochester",
+              "unionName": "Local Union #46",
+              "locationSummary": "Rochester, NY area; within Livingston, Monroe, Ontario, Seneca, Wayne, and Yates counties",
               "regions": [
                 "Finger Lakes"
               ],
@@ -1328,40 +1328,43 @@
               "applicationMethods": [
                 "online_application"
               ],
-              "applicationSummary": "Apply online at SMW46.com during the recruitment period. Applications must be received by 11:59 p.m. on April 7, 2027.",
+              "applicationSummary": "Apply online at SMW46.com during the recruitment period. Applications must be received by April 7, 2027 at 11:59 p.m.",
               "applicationWebsite": "https://www.SMW46.com",
               "applicationEmail": null,
               "applicationPhone": "(585) 647-3200",
               "applicationInPersonAddress": null,
               "applicationMailingAddress": null,
-              "applicationHours": "Available online during the recruitment period.",
+              "applicationHours": null,
               "applicationLimit": null,
               "applicationLimitDetails": null,
               "applicationFee": null,
               "applicationFeeDetails": null,
               "ageRequirement": "Must be at least 18 years old.",
-              "educationRequirement": "Must have a high school diploma or high school equivalency diploma such as TASC or GED, with one year of algebra with a passing grade in Math Course I or Math Course II, or a minimum score of 55 on the TASC or GED math test.",
-              "residencyRequirement": "Must have been a resident for at least one year within the Local Union #46 jurisdiction, which includes Livingston, Monroe, Ontario, Seneca, Wayne, and Yates counties.",
-              "transportationRequirement": "Must have a valid NYS driver's license to operate company vehicles and reliable transportation to job sites and required classes at the approved school.",
-              "drugTestRequirement": "Must take and pass a drug test upon offer of employment; additional drug testing may occur during the apprenticeship program. Drug testing is paid for by the sponsor.",
-              "classRequirement": "Must attend required classes at the approved school.",
+              "educationRequirement": "Must have a high school diploma or high school equivalency diploma (such as TASC or GED), with one year of algebra with a passing grade in Math Course I or Math Course II; or a minimum score of 55 on the TASC or GED math test.",
+              "residencyRequirement": "Must have been a resident for at least one year within the jurisdiction of Sheet Metal Workers of Rochester, Local Union #46, including Livingston, Monroe, Ontario, Seneca, Wayne, and Yates counties.",
+              "transportationRequirement": "Must have reliable transportation to job sites and required classes at the approved school, and a valid NYS driver’s license to operate company vehicles.",
+              "drugTestRequirement": "Must take and pass a drug test upon offer of employment; additional drug testing may be required during the apprenticeship. Drug testing is paid for by the sponsor.",
+              "classRequirement": "Must be able to attend required classes at the approved school.",
               "allRequirements": [
                 "Must be at least 18 years old.",
-                "Must have a high school diploma or a high school equivalency diploma (such as TASC or GED), with one year of algebra with a passing grade in Math Course I or Math Course II; or a minimum of 55 on the TASC or GED math test.",
-                "Must sign an affidavit attesting they are physically able to perform the work of the trade.",
-                "Work in the sheet metal industry may be physical and strenuous, including climbing ladders, scaffolds, and roofs; working at great heights; lifting materials in excess of 70 lbs.; and working outdoors in all types of weather conditions.",
+                "Must have a high school diploma or high school equivalency diploma (such as TASC or GED), with one year of algebra with a passing grade in Math Course I or Math Course II; or a minimum of 55 on the TASC or GED math test.",
+                "Must sign an affidavit attesting that they are physically able to perform the work of the trade.",
+                "Work in the sheet metal industry may be physical and strenuous, including climbing ladders, scaffolds and roofs.",
+                "Work in the sheet metal industry may be physical and strenuous, including working at great heights.",
+                "Work in the sheet metal industry may be physical and strenuous, including lifting materials in excess of 70 lbs.",
+                "Work in the sheet metal industry may be physical and strenuous, including working outdoors in all types of weather conditions.",
                 "Must take and pass a drug test upon offer of employment.",
                 "May be subject to additional drug testing at any time during the apprenticeship program.",
                 "Drug testing is paid for by the sponsor.",
-                "Must have a valid NYS driver's license in order to operate company vehicles.",
+                "Must have a valid NYS driver’s license in order to operate company vehicles.",
                 "Must have reliable transportation to and from various job sites and required classes at the approved school.",
-                "Must be a resident, for at least one year, within the jurisdiction of Sheet Metal Workers of Rochester, Local Union #46, which includes the counties of Livingston, Monroe, Ontario, Seneca, Wayne, and Yates."
+                "Must be a resident, for at least one year, within the jurisdiction of Sheet Metal Workers of Rochester, Local Union #46, including the counties of Livingston, Monroe, Ontario, Seneca, Wayne, and Yates."
               ],
-              "requirementsSummary": "Applicants must be at least 18, have a high school diploma or equivalent with the required math preparation, be physically able to do strenuous trade work, pass a drug test, have a valid NYS driver's license, reliable transportation, and meet the one-year residency requirement in the Local 46 jurisdiction.",
+              "requirementsSummary": "Applicants must be at least 18, meet the education/algebra requirement, live in the union jurisdiction for at least one year, have reliable transportation and a valid NYS driver’s license, and pass drug testing.",
               "contactName": "Sheet Metal Workers of Rochester, Local Union #46",
               "contactPhone": "(585) 254-9151",
               "contactEmail": null,
-              "contactWebsite": "https://www.SMW46.com",
+              "contactWebsite": null,
               "contactSummary": "For further information, contact Sheet Metal Workers of Rochester, Local Union #46 at (585) 254-9151."
             }
           ]
@@ -1404,59 +1407,7 @@
           "ratio": "1:1,1:3",
           "socCode": "49-9021.00",
           "socTitle": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
-          "opportunities": [
-            {
-              "id": "plumbers-steamfitters-local-union-7-jac-heating-ventilation-and-air-conditioning-mechanic-apprentice",
-              "sourceUrl": "https://dol.ny.gov/news/plumbers-steamfitters-local-union-7-jac",
-              "sourceTitle": "Plumbers & Steamfitters Local Union #7 JAC",
-              "jobTitle": "Heating, Ventilation, and Air Conditioning Mechanic Apprentice",
-              "socCode": "49-9021.00",
-              "numberOfOpenings": 5,
-              "sponsorName": "Plumbers & Steamfitters Local Union #7 Joint Apprenticeship and Training Committee",
-              "unionName": "Plumbers & Steamfitters Local Union #7",
-              "locationSummary": "Latham, NY area",
-              "regions": [
-                "Capital Region"
-              ],
-              "recruitmentStartDate": "2025-10-01",
-              "recruitmentEndDate": "2026-09-30",
-              "applicationStartDate": "2025-10-01",
-              "applicationEndDate": "2026-09-01",
-              "applicationMethods": [
-                "in_person_application"
-              ],
-              "applicationSummary": "Obtain applications in person at Local Union #7, 18 Avis Drive, Latham, NY, on the first Thursday of each month from 9:00 a.m. to 4:00 p.m. during the recruitment period. Applications must be received by September 1, 2026.",
-              "applicationWebsite": null,
-              "applicationEmail": null,
-              "applicationPhone": null,
-              "applicationInPersonAddress": "Local Union #7, 18 Avis Drive, Latham, NY 12110",
-              "applicationMailingAddress": null,
-              "applicationHours": "9:00 a.m. to 4:00 p.m. the first Thursday of every month, excluding legal holidays, during the recruitment period",
-              "applicationLimit": null,
-              "applicationLimitDetails": null,
-              "applicationFee": null,
-              "applicationFeeDetails": null,
-              "ageRequirement": "Applicants must be at least 18 years old.",
-              "educationRequirement": "Must have a high school diploma or a high school equivalency diploma such as GED or TASC.",
-              "residencyRequirement": null,
-              "transportationRequirement": null,
-              "drugTestRequirement": "Applicants must be physically able to perform the work as determined by a physical exam and drug testing after selection and prior to enrollment, at the sponsor's expense.",
-              "classRequirement": null,
-              "allRequirements": [
-                "Must be at least 18 years old.",
-                "Must have a high school diploma or a high school equivalency diploma (such as TASC or GED).",
-                "Must be physically able to perform the work required as determined by a physical exam and drug testing after selection and prior to enrollment in apprenticeship, at the expense of the sponsor.",
-                "Must take and pass the Wonderlic Basic Skills aptitude test and score 50 or higher on the exam to be interviewed.",
-                "Must provide DD Form 214, Certificate of Release or Discharge from Active Duty, if applicable, after an offer of employment."
-              ],
-              "requirementsSummary": "Applicants must be 18 or older, have a high school diploma or equivalent, pass the Wonderlic Basic Skills test with a score of 50 or higher, and complete a physical exam and drug test after selection.",
-              "contactName": "Plumbers & Steamfitters Local Union #7",
-              "contactPhone": "(518) 785-9844 or (518) 785-9808 Ext 22",
-              "contactEmail": null,
-              "contactWebsite": null,
-              "contactSummary": "Contact Plumbers & Steamfitters Local Union #7 for further information at (518) 785-9844 or (518) 785-9808 Ext 22."
-            }
-          ]
+          "opportunities": []
         },
         {
           "programAk": 8428,
@@ -1596,64 +1547,7 @@
           "ratio": "1:1,1:3",
           "socCode": "49-9021.00",
           "socTitle": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
-          "opportunities": [
-            {
-              "id": "plumbers-steamfitters-lu-22-jac-western-ny-3-heating-ventilation-air-conditioning-mechanic-apprentice",
-              "sourceUrl": "https://dol.ny.gov/news/plumbers-steamfitters-lu-22-jac-western-ny-3",
-              "sourceTitle": "Plumbers & Steamfitters LU #22 JAC of Western NY",
-              "jobTitle": "Heating, Ventilation, & Air Conditioning Mechanic Apprentice",
-              "socCode": "49-9021.00",
-              "numberOfOpenings": 5,
-              "sponsorName": "Joint Apprenticeship and Training Committee for Plumbers & Steamfitters, Local Union #22",
-              "unionName": "Plumbers & Steamfitters, Local Union #22",
-              "locationSummary": "West Seneca, NY; recruitment for the Finger Lakes and Western regions of New York",
-              "regions": [
-                "Finger Lakes",
-                "Western New York"
-              ],
-              "recruitmentStartDate": "2026-01-20",
-              "recruitmentEndDate": "2027-01-19",
-              "applicationStartDate": "2026-01-20",
-              "applicationEndDate": "2027-01-19",
-              "applicationMethods": [
-                "in_person_application",
-                "mail_application"
-              ],
-              "applicationSummary": "Get the application in person at Local Union #22 in West Seneca on the third Tuesday of each month from 9:00 a.m. to 5:00 p.m. (except legal holidays), then return it by mail or in person. A drop box is available 24/7 for in-person returns.",
-              "applicationWebsite": null,
-              "applicationEmail": null,
-              "applicationPhone": null,
-              "applicationInPersonAddress": "Plumbers & Steamfitters, Local Union #22, 120 Gardenville Parkway, West Seneca, NY 14224",
-              "applicationMailingAddress": "Plumbers & Steamfitters, Local Union #22, 120 Gardenville Parkway, West Seneca, NY 14224",
-              "applicationHours": "9:00 a.m. to 5:00 p.m. on the third Tuesday of each month, excluding legal holidays, during the recruitment period",
-              "applicationLimit": null,
-              "applicationLimitDetails": null,
-              "applicationFee": null,
-              "applicationFeeDetails": null,
-              "ageRequirement": "Must be at least 18 years old.",
-              "educationRequirement": "Must have a high school diploma or a high school equivalency diploma such as TASC or GED.",
-              "residencyRequirement": "Must live in Cattaraugus, Chautauqua, Erie, Niagara, or Wyoming Counties; or in Genesee County in the townships of Alabama, Oakfield, Elba, Pembroke, Batavia, Darien, or Alexander; or in Orleans County in the townships of Yates, Ridgeway, or Shelby; or in Allegany County in the townships of Allen, Alma, Amity, Angelica, Belfast, Bolivar, Caneadea, Centerville, Clarksville, Cuba, Friendship, Genesee, Granger, Hume, New Hudson, Rushford, Scio, or Wirt.",
-              "transportationRequirement": "Must have a valid NYS driver's license to operate company vehicles and reliable transportation to job sites and required classes.",
-              "drugTestRequirement": "Must pass a drug test, at the sponsor's expense, after selection and before enrollment.",
-              "classRequirement": "Must be able to travel to and attend required classes at the approved school.",
-              "allRequirements": [
-                "Must be at least 18 years old.",
-                "Must have a high school diploma or a high school equivalency diploma such as TASC or GED.",
-                "Must provide a signed statement from a personal physician confirming the applicant can physically perform the duties of a Heating, Ventilation, & Air Conditioning Mechanic.",
-                "Must have a valid New York State driver's license in order to operate company vehicles.",
-                "Must have reliable transportation to and from job sites and required classes at the approved school.",
-                "Must reside in Cattaraugus, Chautauqua, Erie, Niagara, or Wyoming Counties; or in Genesee County in the townships of Alabama, Oakfield, Elba, Pembroke, Batavia, Darien, or Alexander; or in Orleans County in the townships of Yates, Ridgeway, or Shelby; or in Allegany County in the townships of Allen, Alma, Amity, Angelica, Belfast, Bolivar, Caneadea, Centerville, Clarksville, Cuba, Friendship, Genesee, Granger, Hume, New Hudson, Rushford, Scio, or Wirt.",
-                "Must pass a drug test, at the sponsor's expense, after selection and prior to enrollment in the apprenticeship program.",
-                "Must take and pass the Work Keys Applied Mathematics, Workplace Documents, and Graphic Literacy assessment tests with a minimum score of four out of seven in each category to be selected for an interview."
-              ],
-              "requirementsSummary": "Applicants must be 18+, have a high school diploma or equivalent, hold a valid NYS driver's license, live in the listed counties/townships, have reliable transportation, pass a drug test, and score at least 4 on required Work Keys tests.",
-              "contactName": "Plumbers & Steamfitters, Local Union #22",
-              "contactPhone": "(716) 668-8500",
-              "contactEmail": null,
-              "contactWebsite": null,
-              "contactSummary": "For further information, contact Plumbers & Steamfitters, Local Union #22 at (716) 668-8500."
-            }
-          ]
+          "opportunities": []
         },
         {
           "programAk": 12844,
@@ -1677,7 +1571,7 @@
         },
         {
           "programAk": 13263,
-          "sponsorName": "KIMCO dba Day & Nite Refrigeration Corp",
+          "sponsorName": "KIM CO Refrigeration Corp dba Day & Nite Refrigeration Corp",
           "tradeName": "Heating, Ventilation and Air Conditioning Mechanic",
           "addressLine1": "10 Charles Street",
           "addressLine2": null,
@@ -1915,14 +1809,34 @@
               "contactSummary": "Call Plumbers and Steamfitters Local Union #773 at (518) 792-9157 for further information."
             }
           ]
+        },
+        {
+          "programAk": 38011,
+          "sponsorName": "Jetway Heating Cooling and Refrigeration LLC",
+          "tradeName": "Heating, Ventilation and Air Conditioning Mechanic",
+          "addressLine1": "224-17 Merrick Blvd",
+          "addressLine2": null,
+          "addressCity": "Laurelton",
+          "addressState": "NY",
+          "addressPostalCode": "11413",
+          "region": "New York City",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-08-19",
+          "programGroupType": "Individual - Non Joint",
+          "programApproach": "Time",
+          "programLength": 48,
+          "ratio": "1:1,1:3",
+          "socCode": "49-9021.00",
+          "socTitle": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+          "opportunities": []
         }
       ]
     },
     {
       "tradeName": "Refrigeration and Air Conditioning Mechanic",
       "displayTradeName": "Refrigeration and Air Conditioning Mechanic",
-      "description": "A Refrigeration and Air Conditioning Mechanic installs, services, and repairs cooling systems in homes, stores, offices, and factories. They connect pipes and wiring, charge systems with refrigerant, test controls, replace worn parts, and track down leaks or faults using tools and gauges. Their work keeps food, medicines, and indoor spaces at safe temperatures.",
-      "programCount": 3,
+      "description": "A Refrigeration and Air Conditioning Mechanic installs, tests, repairs, and maintains cooling and climate control systems in homes, stores, offices, and factories. They connect pipes and wiring, check refrigerant levels, replace worn parts, and troubleshoot units that are not working properly. Their work keeps food cold, indoor air comfortable, and equipment running safely.",
+      "programCount": 4,
       "programs": [
         {
           "programAk": 2369,
@@ -1946,7 +1860,7 @@
         },
         {
           "programAk": 2853,
-          "sponsorName": "KIMCO dba Day & Nite Refrigeration Corp",
+          "sponsorName": "KIM CO Refrigeration Corp dba Day & Nite Refrigeration Corp",
           "tradeName": "Refrigeration and Air Conditioning Mechanic",
           "addressLine1": "10 Charles Street",
           "addressLine2": null,
@@ -1979,6 +1893,26 @@
           "programGroupType": "Group - Joint",
           "programApproach": "Time",
           "programLength": 60,
+          "ratio": "1:1,1:3",
+          "socCode": "49-9021.00",
+          "socTitle": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+          "opportunities": []
+        },
+        {
+          "programAk": 126908,
+          "sponsorName": "The TurboChyll Company",
+          "tradeName": "Refrigeration and Air Conditioning Mechanic",
+          "addressLine1": "131 Engineers Drive",
+          "addressLine2": null,
+          "addressCity": "Hicksville",
+          "addressState": "NY",
+          "addressPostalCode": "11801",
+          "region": "Long Island",
+          "programStatus": "Probation",
+          "programApprovalDate": "2026-10-15",
+          "programGroupType": "Individual - Non Joint",
+          "programApproach": "Time",
+          "programLength": 48,
           "ratio": "1:1,1:3",
           "socCode": "49-9021.00",
           "socTitle": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
