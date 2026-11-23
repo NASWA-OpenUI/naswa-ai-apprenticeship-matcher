@@ -434,11 +434,12 @@ a.btn--accent:focus {
 
 /* ── DOTS (shared styling) ─────────────────────────────────────────────── */
 
-.dot {
+:root .dot {
   width: 8px;
   height: 8px;
   border-radius: var(--app-radius-pill);
   background: var(--nys-color-success);
+  position: relative;
 }
 
 /* ── CHIPS (shared component) ──────────────────────────────────────────── */
@@ -4039,7 +4040,7 @@ p.earnings__summary {
   font-weight: 700;
 }
 
-.detail-hero__hiring-dot {
+.dot.detail-hero__hiring-dot {
   flex: none;
   background: #7fe0a0;
 }
