@@ -11,7 +11,9 @@
     "sponsorName": "Thomas Shortman Training, Scholarship and Safety Fund",
     "unionName": null,
     "locationSummary": "New York, NY area",
-    "regions": [],
+    "regions": [
+      "New York City"
+    ],
     "recruitmentStartDate": "2026-10-26",
     "recruitmentEndDate": "2026-11-06",
     "applicationStartDate": "2026-10-26",
